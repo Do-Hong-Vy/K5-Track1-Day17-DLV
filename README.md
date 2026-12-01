@@ -1,11 +1,9 @@
 # K5 · Track 1 · Day 17 — Product Discovery: Finding and Validating Pain Points
 
-## 1. Thông tin cá nhân và nhóm
+## 1. Thông tin nhóm
 
 | Mục | Nội dung |
 | --- | --- |
-| Mã học viên (MHV) | ……… |
-| Họ và tên | ……… |
 | Tên nhóm | DLV |
 | Case đã chọn | Case 1 — AI Tutor: Chấm nhanh bài nộp |
 
