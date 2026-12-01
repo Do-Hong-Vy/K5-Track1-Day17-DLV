@@ -7,8 +7,15 @@
 | Mã học viên (MHV) | ……… |
 | Họ và tên | ……… |
 | Tên nhóm | DLV |
-| Thành viên | Đỗ Hồng Vỹ (2A202604107) · Tạ Tiến Dũng (2A202603526) · Nguyễn Thị Khánh Linh (2A202603845) |
 | Case đã chọn | Case 1 — AI Tutor: Chấm nhanh bài nộp |
+
+**Thành viên nhóm:**
+
+| STT | Họ và tên | MSSV |
+| --- | --- | --- |
+| 1 | Đỗ Hồng Vỹ | 2A202604107 |
+| 2 | Tạ Tiến Dũng | 2A202603526 |
+| 3 | Nguyễn Thị Khánh Linh | 2A202603845 |
 
 ## 2. Problem Hypothesis Brief (kết quả Chặng 1 của nhóm)
 
