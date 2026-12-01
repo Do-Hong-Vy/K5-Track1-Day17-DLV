@@ -1,4 +1,7 @@
-Bản chép lời (transcript) của nguồn Mua Ha 4.m4a hiện không có thông tin mốc thời gian (timestamp), nên không thể cung cấp thời gian cụ thể cho từng lượt thoại. Dưới đây là nội dung hội thoại được phân tách theo Người hỏi và Người trả lời từ bản ghi:
+# Transcript — Nguyễn Thị Khánh Linh · 2A202603845 (phỏng vấn P3)
+
+> Transcript của bản ghi P3 ([recording link](2A202603845-recording-link.md)), chép bằng công cụ chuyển giọng nói thành chữ; giữ nguyên lời của cả hai bên, không tóm tắt hay sửa ý. Bản chép không có mốc thời gian. Lỗi nhận dạng giọng nói được giữ nguyên, ví dụ: "Tết" = test, "Asian" = agent, "check boy" / "checkboy" = checkpoint, "ai" = AI, "lock" = log, "Redmi" = README, "World Drive" / "đọc bừa đi. Rodar" = guardrail. Người hỏi: Nguyễn Thị Khánh Linh. Người trả lời: P3, bạn cùng lớp ngoài nhóm.
+
 Người hỏi: Chào bạn, mình đang tìm hiểu trải nghiệm và là làm và lộ bài tập lát trong khóa. Mình xin khoảng 5 đến 7 phút để nghe một lần bạn làm bài làm cụ thể của bạn. Ờ bạn có đồng ý cho mình ghi âm bài học không ạ? Mình sẽ không chia sẻ công khai
 .
 Người trả lời: Có mình đồng ý

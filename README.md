@@ -238,7 +238,7 @@ _Ngoại lệ:_ nếu người tham gia **tự nhắc** tới AI hay công cụ 
 - [x] Story opener neo vào "lần gần nhất".
 - [x] Ba câu hỏi chính nối trực tiếp với Big 3.
 - [x] Có câu hỏi có thể làm giả thuyết yếu đi (Big 3 số 3, và "lần nhận góp ý mà không làm theo").
-- [ ] Interviewee đã qua recruitment check — kiểm tra lúc bắt đầu phỏng vấn.
+- [x] Interviewee đã qua recruitment check — P1, P2, P3 đều xác nhận ở đầu buổi (xem notes).
 - [x] Mỗi thành viên đã biết mình phỏng vấn ai — xem bảng phân công.
 
 ### Phân công phỏng vấn
@@ -272,36 +272,42 @@ Ai cũng hỏi đủ Big 3; "nhánh lắng nghe kỹ" chỉ là chỗ mình đà
 
 ## 4. Insight Summary
 
-> **Trạng thái: bản nháp từ notes P1 và P2. Chưa có P3.** Cả nhóm cần đọc lại, sửa, rồi bổ sung dòng của Linh. Bản ghi và notes của 3 người **chưa đủ để kết luận validated**.
+> **Trạng thái: bản nháp từ notes P1, P2, P3 — cả nhóm cần duyệt lại.** Câu trích của P2 lấy từ transcript **dựng lại bằng AI** (xem AI Support Log), chưa phải nguyên văn; câu trích của P3 lấy từ bản chép lời tự động, giữ nguyên lỗi nhận dạng (ghi chú trong `[ ]`). Ba cuộc phỏng vấn **chưa đủ để kết luận validated**.
 
 ### 4.1 Bảng gom insight
 
 | Thành viên                 | Người dùng đã nói hoặc làm gì? (nguyên văn)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  | Nhóm hiểu điều đó nghĩa là gì?                                                                                                                | Với giả thuyết của nhóm                                                                |
 | -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- |
 | Đỗ Hồng Vỹ (P1)            | Mỗi checkpoint có test cho ra điểm; khi qua hết thì "chỉ nhìn lại cái điểm số tổng quan" (01:26). "mình không nắm hết được tổng quan là mỗi cái checkpoint nó chi tiết như thế nào" (01:26). Hỏi AI "bằng chứng nó nằm ở đâu" rồi tự mở code và log: "mình không dựa vào câu trả lời của nó—tức là mình không tin vào nó" (03:56).                                                                                                                                                                                                                                                                                           | Test tự động đã trả lời câu "đạt chưa". Băn khoăn còn lại là P1 có hiểu bài và hiểu phần AI làm hay không. P1 có góp ý từ AI nhưng không tin. | A: **bác bỏ một phần** (với lab có test tự động) · D, E, F: **ủng hộ**                 |
-| Tạ Tiến Dũng (P2)          | "Lúc sắp nộp thì mình lại không lo phần nội dung làm bài mà chủ yếu băn khoăn về quy cách nộp thôi. Kiểu mình không biết tên repo mình đặt đã đúng yêu cầu chưa, rồi trong folder đã có đủ hết các thông tin, các file cần thiết chưa, với cả các trường thông tin nó đã hiển thị đúng chuẩn chưa." (01:12). Copy đề bài và file `SUBMISSION` đưa cho AI bên ngoài đọc (01:51). "Thực ra thì mình chưa gặp hậu quả gì cả, tại vì kết quả chấm chi tiết các bài lab cũng không được public ra ngoài. Nên nếu có vướng mắc gì lúc nộp thì cùng lắm chắc chỉ là bị nộp muộn thôi chứ chưa thấy bị trừ điểm gì rõ rệt." (02:29). | P2 lo về quy cách nộp bài, không lo về nội dung so với rubric. P2 còn thời gian kiểm tra trước hạn và chưa thấy hậu quả điểm số.              | A: **không ủng hộ** · B: **không ủng hộ** · D: **ủng hộ** · nhánh mới G (quy cách nộp) |
-| Nguyễn Thị Khánh Linh (P3) | ☐ _chưa có (notes P3 còn trống)_                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |                                                                                                                                               |                                                                                        |
+| Tạ Tiến Dũng (P2)          | ⚠️ *Theo transcript dựng lại, chưa đối chiếu bản ghi:* "Lúc sắp nộp thì mình lại không lo phần nội dung làm bài mà chủ yếu băn khoăn về quy cách nộp thôi. Kiểu mình không biết tên repo mình đặt đã đúng yêu cầu chưa, rồi trong folder đã có đủ hết các thông tin, các file cần thiết chưa, với cả các trường thông tin nó đã hiển thị đúng chuẩn chưa." (01:12). Copy đề bài và file `SUBMISSION` đưa cho AI bên ngoài đọc (01:51). "Thực ra thì mình chưa gặp hậu quả gì cả, tại vì kết quả chấm chi tiết các bài lab cũng không được public ra ngoài. Nên nếu có vướng mắc gì lúc nộp thì cùng lắm chắc chỉ là bị nộp muộn thôi chứ chưa thấy bị trừ điểm gì rõ rệt." (02:29). | P2 lo về quy cách nộp bài, không lo về nội dung so với rubric. P2 còn thời gian kiểm tra trước hạn và chưa thấy hậu quả điểm số.              | A: **không ủng hộ** · B: **không ủng hộ** · D: **ủng hộ** · nhánh mới G (quy cách nộp) |
+| Nguyễn Thị Khánh Linh (P3) | "Mình chạy bài Tết [test] có điểm rồi nhưng lúc nộp vẫn chưa yên tâm". "Test cho bài qua những trường hợp được kiểm tra nhưng mình chưa hiểu vì sao nó qua." Hỏi AI chỉ ra code và log của từng checkpoint, rồi "tự mở những chỗ đó xem có thật không" — vì "có lúc nó nói đã làm đủ nhưng giải thích rất chung". Riêng việc kiểm tra mất "Khoảng 25 phút". Nộp "khoảng 19:30 hạn là 23:59". "Là Tết [test] đạt rồi nhưng mình chưa làm chủ bài." | Giống P1: test đã trả lời "đạt chưa"; băn khoăn còn lại là hiểu phần AI làm. P3 không tin giải thích chung của AI và tự kiểm tra bằng code/log. Còn thời gian sửa ở bài này. | A: **không ủng hộ** · B: **không ủng hộ** ở bài này · D, E, F: **ủng hộ** |
 
 ### 4.2 Đối chiếu với giả thuyết
 
-- **Lặp lại ở 2 người trở lên:** cả P1 và P2 đều đã có bước tự soát bằng công cụ AI bên ngoài trước khi nộp (P1 hỏi AI chỗ có bằng chứng; P2 đưa đề + file `SUBMISSION` cho AI). Cả hai đều chưa kể được lần nào bị trừ điểm hay phải bổ sung bài (P1 chưa được hỏi câu này; P2 nói kết quả chấm chi tiết không được công bố).
-- **Có bằng chứng ủng hộ:** D — đã có cách tự soát (2/2 người); E — không tin góp ý (P1). **Không ai nhắc tới:** tiêu chí định tính mơ hồ — đây là lõi của A; C — chỉ cần qua ngưỡng. **B chưa rõ:** P1 kể có những lần nộp sát giờ nhưng chưa neo vào bài cụ thể; P2 làm xong ngay trên lớp.
-- **Bất ngờ:** (1) với lab có test tự động, băn khoăn chuyển sang "mình có hiểu bài / hiểu phần AI làm không" (F, P1); (2) băn khoăn về quy cách nộp chứ không phải nội dung (G, P2); (3) học viên không thấy điểm từng tiêu chí, nên khó cảm nhận hậu quả.
+- **Lặp lại ở 2 người trở lên:**
+  - Cả 3 người đều tự soát bài bằng công cụ AI bên ngoài trước khi nộp (D).
+  - P1 và P3 cùng một cách làm: hỏi AI chỉ ra code/log làm bằng chứng, rồi **tự mở code và log** vì không tin câu trả lời của AI (E); cả hai nhờ AI đặt câu hỏi lại để tự kiểm tra độ hiểu.
+  - P1 và P3 đều đã có điểm test nhưng vẫn băn khoăn vì **chưa hiểu phần AI làm** (F).
+  - Cả 3 người đều chưa kể được lần nào bị trừ điểm hay phải bổ sung bài; P2 và P3 nói chưa có kết quả/nhận xét chi tiết.
+- **Có bằng chứng ủng hộ:** D (3/3), E (P1, P3), F (P1, P3). **Không ai nhắc tới:** tiêu chí định tính mơ hồ — lõi của A; C — chỉ cần qua ngưỡng. **B chưa rõ:** ở bài gần nhất, cả 3 đều còn thời gian (P1 "thường" nộp trước 4–5 tiếng, P2 xong trên lớp, P3 nộp 19:30, hạn 23:59); P1 và P3 kể có lần nộp sát hạn, để AI quyết định/sửa rồi nộp luôn, nhưng không neo được vào bài cụ thể.
+- **Bất ngờ:** (1) với lab có test tự động, băn khoăn chuyển sang "mình có hiểu và làm chủ phần AI làm không" (F); (2) P2 lo về quy cách nộp chứ không phải nội dung (G, một người); (3) học viên không thấy điểm/nhận xét chi tiết, nên khó cảm nhận hậu quả.
 - **Vẫn chỉ là giả định:** hậu quả thật về điểm; với bài **không** có test tự động (báo cáo, build phase) thì pain A có xuất hiện không.
+- **Lưu ý về độ tin cậy:** P1 và P3 kể về cùng một bài lab (guardrail, 3 checkpoint) — ☐ nhóm xác nhận đây là hai người khác nhau. Câu trích P2 là bản dựng lại, cần đối chiếu bản ghi.
 
 ### 4.3 Insight
 
-1. **Học viên đã có sẵn bước tự soát bằng công cụ AI bên ngoài trước khi nộp, nên lúc bấm nộp không phải chỗ trống hoàn toàn.** — P1: hỏi AI "bằng chứng nó nằm ở đâu" rồi tự mở code/log (03:56); P2: đưa đề + file `SUBMISSION` cho AI rà các đầu mục cần có.
-2. **Với lab có test tự động, học viên không băn khoăn "đạt chưa" mà băn khoăn "mình có hiểu và làm chủ phần AI làm không".** — P1: "nếu dùng con AI làm—thì xong bài lab đấy mình cũng chưa chắc được là mình có tự tin vào độ AI nó làm không" (07:10).
-3. **Học viên chưa thấy hậu quả về điểm của việc sót tiêu chí, vì không nhận được kết quả chấm chi tiết.** — P2: "Thực ra thì mình chưa gặp hậu quả gì cả, tại vì kết quả chấm chi tiết các bài lab cũng không được public ra ngoài. Nên nếu có vướng mắc gì lúc nộp thì cùng lắm chắc chỉ là bị nộp muộn thôi chứ chưa thấy bị trừ điểm gì rõ rệt." (02:29).
+1. **Học viên đã tự soát bài bằng công cụ AI bên ngoài trước khi nộp, nhưng không tin hẳn câu trả lời của AI nên vẫn tự kiểm tra lại bằng code và log.** — P1: "mình không dựa vào câu trả lời của nó—tức là mình không tin vào nó, mình muốn tận mắt nhìn xem cái code và những cái log đó nó thực sự tồn tại chưa" (03:56). P3: "có lúc nó nói đã làm đủ nhưng giải thích rất chung. Mình không biết nó đang dựa vào bài thật hay chỉ trả lời cho có."
+2. **Với lab có test tự động, học viên không băn khoăn "đạt chưa" mà băn khoăn "mình có hiểu và làm chủ phần AI làm không".** — P1: "nếu dùng con AI làm—thì xong bài lab đấy mình cũng chưa chắc được là mình có tự tin vào độ AI nó làm không" (07:10). P3: "Là Tết [test] đạt rồi nhưng mình chưa làm chủ bài."
+3. **Học viên chưa thấy hậu quả về điểm của việc thiếu sót, vì chỉ có điểm test và không nhận được kết quả chấm chi tiết.** — P3: "chưa có nhận xét chi tiết ờ mình chỉ biết điểm tết [test] nên chưa thể nói việc chưa hiểu đó làm mình bi trừ điểm". P2 *(transcript dựng lại)*: "kết quả chấm chi tiết các bài lab cũng không được public ra ngoài" (02:29).
 
-**Giả thuyết của nhóm (Pain A): chưa đủ bằng chứng, đang nghiêng về bị bác bỏ ở dạng ban đầu.** Cả hai người đều không nhắc tới tiêu chí định tính mơ hồ, và không ai kể được hậu quả về điểm.
+**Giả thuyết của nhóm (Pain A): không được ủng hộ — bị bác bỏ ở dạng ban đầu với lab có test tự động; chưa rõ với bài không có test.** Không ai trong 3 người nhắc tới tiêu chí định tính mơ hồ; P1 và P3 đã có điểm test và băn khoăn vì chuyện khác (F); không ai kể được hậu quả về điểm.
 
 **Ẩn số còn lại (kiểm tiếp ở ngày 19):**
 
-- Học viên có từng mất điểm hay phải bổ sung bài vì sót tiêu chí không? Họ có biết điều đó không?
-- Ở bài không có test tự động, pain A có xuất hiện không?
-- F (hiểu phần AI làm) và G (quy cách nộp) có lặp ở P3 và ở người khác không?
+- Học viên có từng mất điểm hay phải bổ sung bài vì thiếu sót không? Họ có biết điều đó không?
+- Ở bài không có test tự động (báo cáo, build phase), pain A có xuất hiện không?
+- F có lặp ở người làm bài lab khác (không phải bài guardrail) không? G (quy cách nộp) có lặp ở người khác P2 không?
+- Lần nộp sát hạn, để AI quyết định/sửa rồi nộp luôn (P1, P3), xảy ra thường đến mức nào, và hậu quả ra sao?
 
 ## 5. Reflection
 
@@ -392,6 +398,8 @@ Trước khi phỏng vấn, mình mặc định học viên lo lắng về việ
 | **Chặng 3**             | Dũng                       | Gemini dựng lại bản gỡ băng `2A202603526-transcript.md` có mốc thời gian và sắp xếp bảng `2A202603526-notes.md` (tách riêng Facts khỏi Diễn giải đối chiếu Big 3) dựa trên các ý chính từ raw notes buổi phỏng vấn P2 của Dũng                | AI không tự nghe file ghi âm gốc nên phần diễn đạt lời thoại trong transcript được mở rộng từ tóm tắt của Dũng, có thể lệch câu chữ chi tiết so với lời nói gốc                                                                                       | Dũng rà soát lại toàn bộ ý chính trong transcript và trích dẫn nguyên văn (`01:12`, `02:29`) đảm bảo bám sát đúng sự thật P2 đã chia sẻ, đồng thời ghi nhận liên lạc Zalo của P2 cho Ngày 19                          |
 | **Chặng 4**             | Dũng                       | Gemini gợi ý cấu trúc trả lời cho 3 câu hỏi mới của phần **Reflection** dựa trên dữ liệu phỏng vấn P2                                                                                                                                         | Nháp Reflection đầu tiên của AI còn nhắc tới các sửa đổi Conversation Guide chưa cập nhật vào file chung và nhắc tới P3 khi chưa có dữ liệu                                                                                                           | Dũng tự rà soát lại cho khớp 100% với trạng thái hiện tại của repo (chỉ đối chiếu trên dữ liệu P1 và P2 hiện có, bỏ đoạn nói về sửa guide chưa thực hiện) và tự hoàn thiện phần Reflection cá nhân                    |
 | Chặng 4 (cập nhật đề)   | Vỹ                         | Claude đối chiếu repo với đề Chặng 4 bản cập nhật, soạn bản nháp Insight Summary (mục 4) từ notes P1, P2, thêm nhánh G ở mục 2.5, và xếp lại Reflection của Vỹ theo 3 câu hỏi mới (giữ nguyên văn Vỹ đã viết)                                 | Insight 3 và dòng P2 ban đầu chưa có câu nguyên văn vì notes P2 chưa có quote; AI chỉ đọc notes, không nghe bản ghi P2                                                                                                                                | Dũng đã bổ sung transcript + exact quote P2 (`01:12`, `02:29`) vào notes và Insight Summary; chờ bổ sung P3                                                                                                           |
+| Chặng 4 (rà soát cuối) | Vỹ | Claude rà toàn repo theo đề: đổi tên transcript P3 cho đúng chuẩn và thay dòng lời của công cụ chép lời bằng tiêu đề; sắp notes P3 từ transcript P3 (chỉ dùng câu có trong transcript); cập nhật Insight Summary với P3; ghi rõ transcript P2 là bản AI dựng lại; ẩn tên và Zalo của P2 khỏi repo public | AI không nghe được bản ghi P2, P3; notes P3 và phần diễn giải là nháp của AI, chưa phải cách hiểu của Linh | ☐ Linh duyệt notes P3 và điền ngày, thời lượng; ☐ Dũng thay transcript P2 bằng bản chép từ bản ghi; nhóm duyệt Insight Summary |
+| Chặng 3–4 | Linh | ☐ *Linh khai báo: công cụ chép lời bản ghi P3 (đầu file transcript gốc có dòng do công cụ AI sinh ra), GitHub Copilot sửa file chuẩn bị phỏng vấn (commit `e54e644`), và các công cụ AI khác nếu có* | | |
 
 > AI không được dùng để tạo interview data, bịa quote hay viết reflection thay cho việc tự nghe lại cuộc phỏng vấn.
 
@@ -418,12 +426,12 @@ drafts/HoVaTen-MSSV.md                    # nháp cá nhân Chặng 1 (trước 
 
 - [x] Repo đúng tên `K5-Track1-Day17-DLV`.
 - [x] TEAM.md đủ họ tên và mã học viên của cả nhóm.
-- [x] README.md đủ sáu phần (Insight Summary còn là bản nháp).
-- [ ] Mỗi thành viên có file `interview/MãHọcViên-notes.md` của chính lượt mình làm interviewer — Vỹ ✅ · Dũng ✅ · Linh ☐
-- [ ] Bản ghi hoặc recording link của từng người mở được với giảng viên/TA, không công khai — Vỹ ✅ · Dũng ✅ · Linh ☐
-- [ ] Mỗi bản ghi có file transcript đi kèm (`interview/MãHọcViên-transcript.md`, nguyên văn cả hai bên, không tóm tắt) — Vỹ ✅ · Dũng ☐ (đang trả lời theo 3 câu cũ, cần viết lại theo 3 câu mới) · Linh ☐
-- [ ] Người được phỏng vấn đã đồng ý cho ghi lại — P1 ✅ · P2 ✅ · P3 ☐
+- [x] README.md đủ sáu phần.
+- [x] Mỗi thành viên có file `interview/MãHọcViên-notes.md` của chính lượt mình làm interviewer — Vỹ ✅ · Dũng ✅ · Linh ✅ (nháp, Linh cần duyệt và điền ngày, thời lượng)
+- [ ] Bản ghi hoặc recording link của từng người mở được với giảng viên/TA, không công khai — Vỹ ✅ · Dũng ✅ · Linh ✅ (cả 3 tự kiểm tra quyền Drive là "Bị hạn chế")
+- [ ] Mỗi bản ghi có file transcript đi kèm (`interview/MãHọcViên-transcript.md`, nguyên văn cả hai bên, không tóm tắt) — Vỹ ✅ · Dũng ☐ (đang là bản AI dựng lại từ ghi chú, cần thay bằng bản chép từ bản ghi) · Linh ✅
+- [x] Người được phỏng vấn đã đồng ý cho ghi lại — P1 ✅ · P2 ✅ · P3 ✅
 - [x] Conversation Guide không làm lộ solution và đã được sửa sau phỏng vấn (phiên bản 2).
-- [ ] Insight Summary có bằng chứng nguyên văn và ghi rõ giả thuyết được ủng hộ / bị bác bỏ / chưa rõ — còn thiếu P3 và quote P2
-- [ ] Reflection 3 câu mới của từng người — Vỹ ✅ · Dũng ☐ (đang trả lời theo 3 câu cũ, cần viết lại theo 3 câu mới) · Linh ☐
+- [ ] Insight Summary có bằng chứng nguyên văn và ghi rõ giả thuyết được ủng hộ / bị bác bỏ / chưa rõ — đủ P1, P2, P3; còn chờ nhóm duyệt và transcript thật của P2
+- [ ] Reflection 3 câu mới của từng người — Vỹ ✅ · Dũng ✅ · Linh ☐
 - [ ] Mỗi thành viên dán link `https://github.com/Do-Hong-Vy/K5-Track1-Day17-DLV` vào bài **Lab Submission**.

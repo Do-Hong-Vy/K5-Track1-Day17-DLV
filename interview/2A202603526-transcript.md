@@ -1,8 +1,8 @@
 # Transcript — Tạ Tiến Dũng · 2A202603526 (phỏng vấn P2)
 
-Transcript của bản ghi P2 ([Link ghi âm P2]). Giữ nguyên lời của cả hai bên, không tóm tắt hay sửa ý. Người phỏng vấn: Tạ Tiến Dũng. Người trả lời: P2 (Nguyễn Văn Minh), bạn cùng lớp ngoài nhóm.
+> ⚠️ **Đây không phải transcript nguyên văn.** Theo AI Support Log (dòng Chặng 3 của Dũng), bản này do Gemini **dựng lại từ ghi chú tóm tắt** của Dũng, không chép từ bản ghi, nên câu chữ và mốc thời gian có thể lệch lời gốc. ☐ Dũng cần thay bằng bản chép lời thật của [bản ghi P2](2A202603526-recording-link.md) (dùng công cụ chuyển giọng nói thành chữ). Người phỏng vấn: Tạ Tiến Dũng. Người trả lời: P2, bạn cùng lớp ngoài nhóm.
 
-00:05 – Người phỏng vấn: Chào Minh, cảm ơn bạn đã dành chút thời gian. Mình đang tìm hiểu xem các bạn trong lớp thực sự làm và nộp bài lab như thế nào để hiểu chuyện gì diễn ra thực tế. Không có câu trả lời đúng hay sai đâu, mình cũng không giới thiệu sản phẩm gì cả — mình chỉ muốn nghe câu chuyện thật của bạn. Mình xin phép ghi âm lại để nghe lại cho chính xác, bản ghi chỉ dùng cho bài học và không chia sẻ công khai. Bạn đồng ý chứ?
+00:05 – Người phỏng vấn: Chào bạn, cảm ơn bạn đã dành chút thời gian. Mình đang tìm hiểu xem các bạn trong lớp thực sự làm và nộp bài lab như thế nào để hiểu chuyện gì diễn ra thực tế. Không có câu trả lời đúng hay sai đâu, mình cũng không giới thiệu sản phẩm gì cả — mình chỉ muốn nghe câu chuyện thật của bạn. Mình xin phép ghi âm lại để nghe lại cho chính xác, bản ghi chỉ dùng cho bài học và không chia sẻ công khai. Bạn đồng ý chứ?
 
 00:24 – Người trả lời: À okay bạn, thoải mái thôi.
 
@@ -26,7 +26,7 @@ Transcript của bản ghi P2 ([Link ghi âm P2]). Giữ nguyên lời của c�
 
 03:02 – Người trả lời: Mình thấy cũng ổn rồi, chủ yếu cứ đúng cấu trúc folder với file SUBMISSION là yên tâm nộp thôi.
 
-03:11 – Người phỏng vấn: Cảm ơn Minh rất nhiều vì chia sẻ thực tế nhé. Sang ngày 19 tới nhóm mình có thể nhờ bạn dành khoảng 15 phút để trải nghiệm thử một thứ được không? Cho mình xin cách liên lạc của bạn nhé.
+03:11 – Người phỏng vấn: Cảm ơn bạn rất nhiều vì chia sẻ thực tế nhé. Sang ngày 19 tới nhóm mình có thể nhờ bạn dành khoảng 15 phút để trải nghiệm thử một thứ được không? Cho mình xin cách liên lạc của bạn nhé.
 
 03:24 – Người trả lời: Okay bạn, cứ nhắn qua Zalo cho mình là được.
 
