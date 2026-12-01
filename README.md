@@ -99,6 +99,8 @@ Tình huống bắt đầu: học viên vừa làm xong một bài lab/checkpoin
 - **D — đã tự giải quyết:** học viên đã dùng AI trong IDE/ChatGPT/Claude để soát theo rubric ngay trong lúc làm, hoặc bài đã có test tự động báo đạt/không đạt, nên lúc bấm nộp không còn là điểm vướng.
 - **E — không tin phản hồi:** học viên có nguồn góp ý (bạn, TA, AI bên ngoài) nhưng không biết nguồn nào đáng tin — bạn có thể hiểu sai rubric, TA phản hồi muộn, AI khẳng định chắc chắn mà không có căn cứ — nên vẫn không dám quyết định sửa.
 
+- **F — chưa làm chủ bài mình nộp** *(bổ sung sau phỏng vấn P1)*: bài đã có test tự động cho điểm, nhưng học viên — nhất là khi để AI làm phần lớn — không nắm tổng quan bài lab và không chắc phần được làm giúp có đúng, có thật hay không, nên vẫn băn khoăn khi nộp.
+
 **Giả thuyết nhóm chọn để điều tra trước:** **A**
 
 **Lý do chọn:** A là nền mà solution directive đang đứng trên — nếu A sai thì toàn bộ feature mất lý do tồn tại, nên cần kiểm tra trước. B và D được đưa vào Big 3 ở Chặng 2 làm câu hỏi "đáng sợ" vì chúng có thể khiến nhóm đổi hướng.
@@ -149,7 +151,7 @@ Tình huống bắt đầu: học viên vừa làm xong một bài lab/checkpoin
 
 ## 3. Conversation Guide phiên bản cuối
 
-> ⚠️ **Trạng thái:** đang là phiên bản 1 (Chặng 2, trước phỏng vấn). Sau Chặng 3, nhóm sửa trực tiếp vào đây và ghi từng chỗ sửa ở bảng "Thay đổi so với guide trước phỏng vấn" — guide không thay đổi sau phỏng vấn sẽ trượt Gate 4. Xoá dòng trạng thái này khi đã sửa xong.
+> **Trạng thái:** phiên bản 2 — đã sửa sau phỏng vấn P1 (Vỹ). Từng chỗ sửa và lý do ghi ở bảng "Thay đổi so với guide trước phỏng vấn" cuối mục. Sau P2, P3 nhóm bổ sung thêm vào bảng đó.
 >
 > Phần chuẩn bị riêng của từng người phỏng vấn: [Vỹ](interview/prep/DoHongVy-2A202604107.md) · [Dũng](interview/prep/TaTienDung-2A202603526.md) · [Linh](interview/prep/NguyenThiKhanhLinh-2A202603845.md)
 
@@ -157,7 +159,7 @@ Tình huống bắt đầu: học viên vừa làm xong một bài lab/checkpoin
 
 | Điều cần học | Evidence cần tìm | Điều gì khiến nhóm xem lại giả thuyết? |
 | --- | --- | --- |
-| 1. **Pain A có thật và có hậu quả không?** Học viên có thực sự không chắc bài đạt ở một tiêu chí cụ thể, và việc đó đã gây hậu quả thật chưa? | Kể được một bài cụ thể trong 7 ngày, chỉ ra đúng phần/tiêu chí khiến mình băn khoăn; kể được lần bị trừ điểm, phải bổ sung hoặc phải sửa dồn vì hiểu lệch / sót yêu cầu | Không chỉ ra được phần nào cụ thể; băn khoăn nhưng kết quả vẫn ổn; không nhớ lần nào bị trừ điểm vì việc này (→ pain nhỏ) |
+| 1. **Pain A có thật và có hậu quả không — và họ băn khoăn về điều gì?** Học viên không chắc bài *đạt chưa* (A), hay không chắc mình *hiểu bài / hiểu phần được làm giúp* (F)? Việc đó đã gây hậu quả thật chưa? | Bài được chấm thế nào (test/điểm tự động, rubric, TA chấm tay); chỉ ra đúng phần khiến mình băn khoăn; kể được lần bị trừ điểm, phải bổ sung hoặc nhận nhận xét bất ngờ | Bài đã có test tự động trả lời câu "đạt chưa" (→ D); băn khoăn nằm ở việc hiểu bài chứ không ở điểm (→ F); không nhớ lần nào bị trừ điểm (→ pain nhỏ) |
 | 2. **Hiện tại họ tự kiểm tra thế nào, và cách đó có đủ không?** | Các bước cụ thể đã làm trước khi nộp (dò rubric, hỏi bạn/TA, copy sang AI bên ngoài…), tốn bao lâu, sau đó có chắc hơn không; lần đã nhận góp ý mà không làm theo | Nộp luôn không kiểm tra; đã có cách đủ tốt (AI trong lúc làm, test tự động) (→ D); có góp ý nhưng bỏ qua vì không tin nguồn nào (→ E) |
 | 3. **(Câu "đáng sợ") Lúc làm xong bài, họ còn thời gian và có chịu sửa không?** | Ở bài gần nhất, xong trước hạn bao lâu; một lần cụ thể đã phát hiện chỗ thiếu trước khi nộp và đã sửa | Xong sát hạn vài phút, biết thiếu cũng không sửa được (→ B); chỉ cần qua ngưỡng, không quan tâm điểm từng tiêu chí (→ C) |
 
@@ -183,7 +185,11 @@ Nếu không có → cảm ơn và báo giảng viên để đổi cặp.
 
 **Lời mở đầu:**
 
-> "Mình đang tìm hiểu xem các bạn trong khóa thực sự làm và nộp bài lab như thế nào, để hiểu chuyện gì diễn ra ngoài đời. Không có câu trả lời đúng hay sai, mình cũng không giới thiệu sản phẩm gì cả — mình chỉ muốn nghe câu chuyện thật của bạn. Mình xin phép ghi âm để nghe lại, bản ghi chỉ dùng cho bài học và không chia sẻ công khai. Bạn đồng ý chứ?"
+> "Mình đang tìm hiểu cách các bạn trong khóa làm và nộp bài lab, để hiểu chuyện gì diễn ra ngoài đời. Không có câu trả lời đúng hay sai, mình cũng không giới thiệu sản phẩm gì cả — mình chỉ muốn nghe câu chuyện của bạn."
+>
+> "Mình xin phép ghi âm để nghe lại cho chính xác, bản ghi chỉ dùng cho bài học và không chia sẻ công khai. **Bạn có đồng ý cho mình ghi âm không?**"
+
+*Chỉ bấm ghi **sau khi** họ nói đồng ý, rồi xin họ xác nhận lại một câu trong bản ghi. Tránh các cách nói nghe như đang kiểm tra họ, ví dụ "các bạn có thực sự làm bài không".
 
 **Story opener:**
 
@@ -193,14 +199,14 @@ Nếu không có → cảm ơn và báo giảng viên để đổi cặp.
 
 | Điều cần học | Câu hỏi sẽ dùng |
 | --- | --- |
-| 1. Pain A + hậu quả | "Trong bài đó, phần nào làm bạn băn khoăn nhất? Lúc ấy bạn nghĩ gì về phần đó?" → "Sau khi có điểm hoặc nhận xét, phần đó ra sao?" → "Lần gần nhất bạn bị trừ điểm hay phải bổ sung bài là khi nào? Chuyện gì đã xảy ra?" |
-| 2. Workaround | "Ngay trước khi bấm nộp bài đó, bạn đã làm gì với bài?" → "Việc đó mất bao lâu?" → "Làm xong bạn thấy chắc hơn chưa? Vì sao?" → "Có lần nào bạn nhận được góp ý mà không làm theo không? Lần đó thế nào?" |
-| 3. Thời gian và việc sửa (đáng sợ) | "Bạn làm xong bài đó lúc nào, còn bao lâu nữa tới hạn?" → "Lần gần nhất bạn phát hiện bài còn thiếu ngay trước khi nộp là khi nào? Lúc đó bạn đã làm gì?" |
+| 1. Băn khoăn + hậu quả | "Bài đó được chấm thế nào — có test hay điểm tự động không, hay TA chấm?" → "Trong bài đó, phần nào làm bạn băn khoăn nhất? Lúc ấy bạn nghĩ gì về phần đó?" → *(nếu đã có điểm test)* "Đã có điểm rồi thì phần bạn còn băn khoăn là gì?" → "Sau khi có điểm hoặc nhận xét, phần đó ra sao?" → **bắt buộc hỏi:** "Lần gần nhất bạn bị trừ điểm, phải bổ sung bài, hoặc nhận nhận xét làm bạn bất ngờ là bài nào? Chuyện gì đã xảy ra?" |
+| 2. Workaround | "Ngay trước khi bấm nộp bài đó, bạn đã làm gì với bài?" → "Riêng việc kiểm tra đó mất bao lâu?" *(tách khỏi tổng thời gian làm bài)* → "Làm xong bạn thấy chắc hơn chưa? Vì sao?" → "Có lần nào bạn nhận được góp ý mà không làm theo không? Lần đó thế nào?" → *(nếu họ kể có nhờ người/công cụ làm giúp)* "Phần được làm giúp đó, bạn kiểm tra lại thế nào?" |
+| 3. Thời gian và việc sửa (đáng sợ) | "Bài hôm đó bạn bấm nộp lúc mấy giờ, hạn lúc mấy giờ?" → "Lần gần nhất bạn phát hiện bài còn thiếu ngay trước khi nộp là khi nào? Lúc đó bạn đã làm gì?" → *(nếu họ kể có bài nộp sát giờ)* "Bài nào vậy? Sau đó điểm hoặc nhận xét bài đó ra sao?" |
 
 **Kết thúc:**
 
 - "Về chuyện làm và nộp bài, còn điều gì mình chưa hỏi mà bạn thấy quan trọng không?"
-- "Ngày 19 nhóm mình có thể nhờ bạn thử một thứ khoảng 15 phút không? Cho mình xin cách liên lạc nhé."
+- "Ngày 19 nhóm mình có thể nhờ bạn thử một thứ khoảng 15 phút không? Cho mình xin cách liên lạc nhé." *(ghi liên lạc vào notes **ngay lúc đó**; không nói "sau khi bọn mình cải thiện" hay nhắc tới việc nhóm đang làm sản phẩm)*
 - "Bạn có biết ai khác trong lớp cũng hay gặp chuyện như vậy không?"
 
 ### Probe bank — chỉ dùng khi cần đào sâu câu chuyện
@@ -219,12 +225,21 @@ Nếu không có → cảm ơn và báo giảng viên để đổi cặp.
 | User đưa ra | Phản xạ | Cách quay lại evidence |
 | --- | --- | --- |
 | Lời khen ("ý hay đấy", "có cái đó thì tốt") | **Deflect** | "Cảm ơn bạn! Quay lại bài hôm đó, lúc ấy bạn đã làm gì?" |
-| Câu chung chung / lời hứa tương lai ("thường thì…", "chắc mình sẽ…") | **Anchor** | "Lần gần nhất chuyện đó xảy ra là khi nào?" |
-| Ý tưởng hoặc feature request ("giá mà có cái chấm thử…") | **Dig** | "Nếu có thì nó giúp bạn làm được gì? Hiện tại bạn đang xử lý chuyện đó ra sao?" |
+| Câu chung chung / lời hứa tương lai ("thường thì mình nộp trước 4–5 tiếng", "chắc mình sẽ…") | **Anchor** | "Còn bài hôm đó thì bạn nộp lúc mấy giờ?" / "Lần gần nhất chuyện đó xảy ra là khi nào?" |
+| Ý tưởng hoặc feature request ("mình muốn có một cái trợ lý…", "giá mà có cái chấm thử…") | **Dig** | "Nếu có thì nó giúp bạn làm được gì? Lần gần nhất bạn cần điều đó là khi nào, lúc đó bạn đã làm gì?" |
+
+### Cách đặt câu hỏi cần tránh (rút ra từ P1)
+
+- **Hỏi gộp nhiều lựa chọn:** "bạn có nộp lab hay checkpoint hay submission…" → hỏi một ý: "bài gần nhất bạn nộp là bài nào?"
+- **Câu có/không:** "bạn có nộp sát giờ không?" → "bạn bấm nộp lúc mấy giờ, hạn lúc mấy giờ?"
+- **Đưa sẵn hai đáp án:** "bạn tự đánh giá hay hỏi người xung quanh?" → "sau khi nộp, bạn đã làm gì với bài?"
+- **Bỏ qua tín hiệu:** khi họ nhắc tới một lần cụ thể ("có những bài nộp sát giờ quá…") → hỏi ngay "bài nào? rồi sao?" trước khi sang câu khác.
 
 ### Từ không được nói trong phỏng vấn
 
-AI, AI Tutor, chấm tự động, chấm sơ bộ, tính năng, app, "bạn có muốn…", "nếu có… bạn có dùng không", "bạn thấy ý tưởng này thế nào".
+AI, AI Tutor, chấm tự động, chấm sơ bộ, tính năng, app, "cải thiện", "sản phẩm của nhóm", "bạn có muốn…", "nếu có… bạn có dùng không", "bạn thấy ý tưởng này thế nào".
+
+*Ngoại lệ:* nếu người tham gia **tự nhắc** tới AI hay công cụ họ dùng, mình được hỏi tiếp bằng chính từ của họ ("cái AI bạn vừa nói, lần đó bạn hỏi nó gì?") — nhưng không giới thiệu ý tưởng nào.
 
 ### Tự rà soát (Checkpoint 2)
 
@@ -248,11 +263,22 @@ Mỗi người phỏng vấn **một người ngoài nhóm** (hai bên đổi va
 
 Ai cũng hỏi đủ Big 3; "nhánh lắng nghe kỹ" chỉ là chỗ mình đào sâu thêm khi câu chuyện chạm tới.
 
+**Bổ sung sau P1:** P2 và P3 nghe thêm nhánh **F** — người tham gia có băn khoăn về việc *hiểu bài / hiểu phần được làm giúp* không, hay chỉ về điểm.
+
 ### Thay đổi so với guide trước phỏng vấn
 
 | Chỗ sửa | Trước | Sau | Vì sao sửa (dựa trên buổi phỏng vấn) |
 | --- | --- | --- | --- |
-| | | | |
+| Big 3 số 1 — điều cần học | Chỉ hỏi học viên có chắc bài "đạt" không (A) | Hỏi thêm bài được chấm thế nào, và băn khoăn là về "đạt chưa" (A) hay "hiểu bài / hiểu phần được làm giúp" (F) | P1: checkpoint đã có test cho điểm, nhưng P1 vẫn băn khoăn vì "không nắm hết được tổng quan" và "chưa chắc… tự tin vào độ AI nó làm" (01:26, 07:10) |
+| Big 3 số 1 — hậu quả | Câu hậu quả đặt cuối, dễ bị bỏ qua | Đánh dấu **bắt buộc hỏi**, thêm "nhận xét làm bạn bất ngờ" | Phỏng vấn P1 không có câu nào về điểm bị trừ hay nhận xét của TA → thiếu evidence về consequence |
+| Big 3 số 2 — thời gian kiểm tra | "Việc đó mất bao lâu?" | "Riêng việc kiểm tra đó mất bao lâu?" | P1 trả lời 2–3 tiếng nhưng là tổng thời gian làm bài, không tách được thời gian tự kiểm tra (04:32–04:45) |
+| Big 3 số 2 — phần được làm giúp | Không có | Thêm câu hỏi kiểm tra lại phần được làm giúp | P1 tự mở code/log để kiểm tra phần AI làm vì "mình không tin vào nó" (03:56) |
+| Big 3 số 3 — thời điểm nộp | "Bạn làm xong bài đó lúc nào…" (khi hỏi thực tế bị nói thành "có nộp sát giờ không") | "Bấm nộp lúc mấy giờ, hạn lúc mấy giờ?" + hỏi tiếp khi họ nhắc bài nộp sát giờ | Câu có/không nhận về câu trả lời chung "thường thì nộp trước 4–5 tiếng" (02:37); lần nộp sát giờ ở 06:09 chưa được neo vào bài cụ thể |
+| Lời mở đầu | Xin ghi âm dạng câu khẳng định | Tách thành câu hỏi "Bạn có đồng ý cho mình ghi âm không?", chỉ bấm ghi sau khi đồng ý | P1: xin phép ghi âm ở dạng "…bạn nhé" và câu mở đầu bị nói thành "có thực sự làm và nộp bài lab thật không" (00:04) |
+| Ba phản xạ | Ví dụ chung | Thêm ví dụ thật từ P1 cho Anchor và Dig | Bỏ lỡ Anchor ở 02:37 và Dig ở 07:10 (feature request "một cái trợ lý") |
+| Mục mới "Cách đặt câu hỏi cần tránh" | Không có | 4 lỗi cụ thể và cách hỏi lại | P1: hỏi gộp (00:26), có/không (02:31), đưa sẵn hai đáp án (03:12), bỏ qua tín hiệu (06:09) |
+| Kết thúc + từ không được nói | Chỉ xin liên lạc | Ghi liên lạc ngay; cấm "cải thiện", "sản phẩm của nhóm" | Câu kết "sau khi bọn mình cải thiện" lộ việc nhóm đang làm sản phẩm; chưa ghi được liên lạc (08:11) |
+| Phân công | Chưa có nhánh F | P2, P3 nghe thêm nhánh F | Cần kiểm tra xem phát hiện từ P1 có lặp ở người khác không |
 
 ## 4. Practice Reflection
 
