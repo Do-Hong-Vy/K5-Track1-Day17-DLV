@@ -286,9 +286,36 @@ Ai cũng hỏi đủ Big 3; "nhánh lắng nghe kỹ" chỉ là chỗ mình đà
 
 ### Đỗ Hồng Vỹ · 2A202604107
 
-1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?** ………
-2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?** ………
-3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?** ………
+#### 1. Câu hỏi nào đã giúp user kể một tình huống cụ thể?
+
+Câu hỏi hiệu quả nhất của mình là câu hỏi ở mốc **01:11**, vì nó khiến bạn ấy kể lại được một tình huống cụ thể và quy trình làm bài thực tế cho bài lab ngày hôm qua.
+
+**Câu hỏi nguyên văn (01:11):**
+
+> "Ờ thế thì bạn cho mình hỏi là bạn có thể kể thêm một chút về cái vấn đề của cái bài đó, và khi mà bạn làm gần xong ấy, cho tới khi mà bạn bấm nút nộp ấy, thì cái cách bạn làm trong cái khoảng thời gian đó là như thế nào?"
+
+**Điều người được phỏng vấn kể ra (01:26 – 02:30):** bạn ấy kể cụ thể về bài lab ngày hôm qua làm về việc xây dựng guardrail cho AI agent (nhằm tăng độ bảo mật và ràng buộc cho câu trả lời của agent). Bạn mô tả từng bước thực tế từ lúc nhận đề đến khi nộp:
+
+- Đọc file README và tài liệu hướng dẫn trước.
+- Làm qua từng checkpoint (bài có 3 checkpoint) và chạy các bộ test / test case để xem điểm đã đạt hay vượt mốc chưa.
+- Trong quá trình làm, test case nào sai thì chỉ sửa đúng chỗ đó.
+- Khi thấy qua đủ các checkpoint rồi thì chỉ nhìn lại điểm số tổng quan rồi nộp, chứ thực chất không nắm hết được chi tiết từng checkpoint.
+
+#### 2. Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?
+
+**a. Lỗi hỏi câu có/không và thói quen chung (02:31).** Nghe lại, mình thấy ở mốc 02:31 mình đã hỏi một câu đóng/chung chung về thói quen ("bạn có nộp sát giờ hay không hay là bạn nộp trước đó khoảng bao nhiêu thời gian?"), nên chỉ nhận được câu trả lời chung chung là "Thường thì mình sẽ nộp trước cỡ 4–5 tiếng" mà không có dữ liệu cụ thể cho bài hôm qua. Lần sau mình sẽ hỏi thẳng vào sự việc gần nhất: *"Bài lab hôm qua hạn nộp là mấy giờ, và thực tế bạn bấm nút nộp lúc mấy giờ?"*
+
+**b. Lỗi bỏ lỡ đào sâu tình huống cụ thể và hậu quả (06:09 – 06:55).** Nghe lại, mình thấy ở mốc 06:09 mình đã bỏ qua không hỏi tiếp khi bạn ấy kể có những lần nộp sát giờ phải để AI tự quyết định hộ, cũng như cả buổi mình chưa hỏi lần nào bị trừ điểm hay phải bổ sung bài, nên chỉ nhận được câu trả lời chung chung về cảm giác bị động khi sát giờ ("sát giờ quá rồi mình không biết làm gì hơn nữa"). Lần sau mình sẽ hỏi sâu hơn ngay lúc đó: *"Lần gần nhất bạn phải để AI quyết định hộ là bài nào, hôm đó kết quả chấm ra sao? Bạn có từng bị trừ điểm hay phải làm bổ sung lại bài nào vì nộp vội như vậy chưa?"*
+
+**c. Lưu ý thêm (07:10).** Khi P1 tự đề xuất muốn có "một cái trợ lý" đặt câu hỏi và giải thích lại bài lab, mình đã chuyển sang hỏi về bạn bè ở 07:53 thay vì hỏi tiếp: *"Cụ thể trợ lý đó cần giúp bạn làm được gì, và lần gần nhất bạn thấy cần nó là vào lúc nào?"*
+
+#### 3. Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?
+
+**a. Đổi câu hỏi có/không thành "bấm nộp lúc mấy giờ, hạn lúc mấy giờ?"** Nhóm sửa câu hỏi về thời gian nộp từ dạng có/không sang hỏi thẳng giờ bấm nộp và giờ deadline vì trong buổi phỏng vấn của mình, ở mốc 02:31 khi hỏi "có nộp sát giờ hay không", P1 chỉ trả lời ước lượng theo thói quen ("thường nộp trước 4–5 tiếng"). Hỏi thẳng hai mốc giờ cụ thể sẽ giúp lấy được hành vi thực tế của bài gần nhất thay vì câu trả lời khái quát.
+
+**b. Thêm câu "bài được chấm thế nào?" và nhánh F.** Nhóm sửa guide bằng cách thêm câu hỏi về cách chấm bài và nhánh F vì trong buổi phỏng vấn của mình (01:26, 02:54, 03:21), P1 dù đã có bộ test case tự động để kiểm tra điểm từng checkpoint, bạn vẫn gặp khó khăn nhất ở việc tự đánh giá và không chắc mình có thực sự hiểu bài hay không (đến mức phải tự nhờ AI đặt câu hỏi ngược lại). Việc hỏi rõ cơ chế chấm bài và đi vào nhánh F giúp bóc tách khoảng trống giữa "đạt điểm test" và "thực sự hiểu bài".
+
+**c. Đưa câu hỏi hậu quả thành bắt buộc hỏi.** Nhóm sửa câu hỏi về hậu quả thành phần bắt buộc vì trong buổi phỏng vấn của mình, cả buổi mình đã thiếu hẳn phần hỏi về việc P1 có từng bị trừ điểm hay phải bổ sung bài không — ngay cả khi bạn ấy kể ở mốc 06:09 rằng từng có những bài sát giờ phải để AI quyết định rồi ấn nộp luôn và sau đó không sửa được gì. Bắt buộc hỏi hậu quả giúp đánh giá đúng mức độ ảnh hưởng thực tế của vấn đề.
 
 ### Tạ Tiến Dũng · 2A202603526
 
