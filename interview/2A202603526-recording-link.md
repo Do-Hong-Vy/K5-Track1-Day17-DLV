@@ -6,5 +6,5 @@
 | Mục | Nội dung |
 | --- | --- |
 | Người tham gia | P2 |
-| Link bản ghi | ……… |
-| Đã xin phép ghi âm | Có / Không |
+| Link bản ghi | https://drive.google.com/file/d/1JtGQBEr5TqaGhiBM-4ad7J-gTw7Y3dwy/view?usp=sharing |
+| Đã xin phép ghi âm | Có |
