@@ -8,7 +8,7 @@
 
 **Ngày phỏng vấn:** 01/12/2026 · **Thời lượng:** ~8,5 phút · **Đã xin phép ghi âm:** Có
 
-**Liên lạc để mời thử prototype ngày 19:** người tham gia đã đồng ý (08:25) — ……… *(bổ sung cách liên lạc, bản ghi không có)*
+**Liên lạc để mời thử prototype ngày 19:** người tham gia đã đồng ý (08:25)
 
 > Facts lấy từ bản ghi, kèm mốc thời gian. Câu trong ngoặc kép là lời nguyên văn của người tham gia.
 
