@@ -6,13 +6,24 @@
 | --- | --- |
 | Mã học viên (MHV) | ……… |
 | Họ và tên | ……… |
-| Tên nhóm | ……… |
-| Thành viên | ……… · ……… · ……… |
+| Tên nhóm | DLV |
+| Thành viên | Đỗ Hồng Vỹ (2A202604107) · Tạ Tiến Dũng (2A202603526) · Nguyễn Thị Khánh Linh (2A202603845) |
 | Case đã chọn | Case 1 — AI Tutor: Chấm nhanh bài nộp |
 
 ## 2. Problem Hypothesis Brief (kết quả Chặng 1 của nhóm)
 
 > Mọi nội dung dưới đây là **hypothesis** của nhóm, chưa phải fact về user. Các nhận định như "TA trả bài sau vài ngày" hay "học viên hay sót tiêu chí" đều là giả định cần kiểm chứng qua phỏng vấn.
+>
+> **Bản hội tụ từ 3 nháp cá nhân:** [Đỗ Hồng Vỹ](drafts/DoHongVy-2A202604107.md) · [Tạ Tiến Dũng](drafts/TaTienDung-2A202603526.md) · [Nguyễn Thị Khánh Linh](drafts/NguyenThiKhanhLinh-2A202603845.md)
+
+#### Các điểm nhóm đã chốt khi so 3 nháp
+
+| Điểm khác nhau | Các phương án trong nháp | Nhóm chốt | Lý do |
+| --- | --- | --- | --- |
+| Pain B (cạnh tranh) | Vỹ: không còn thời gian sửa · Dũng: kiểm tra thủ công rời rạc, tốn bước · Linh: không biết phản hồi nào đáng tin | **B = không còn thời gian sửa**; "không tin phản hồi" giữ làm giải thích E; "rời rạc, tốn bước" đưa vào bảng Evidence (dòng Workaround) | B về thời gian có thể bác bỏ cả trigger "lúc bấm nộp"; B "rời rạc" dễ thành pain chứa feature (thiếu một công cụ gộp) |
+| Phạm vi actor | Vỹ, Linh: học viên khóa AI Thực chiến · Dũng: học viên các khóa thực hành nói chung | **Học viên khóa AI Thực chiến** | Người phỏng vấn và người thử prototype đều ở trong lớp |
+| JTBD | Vỹ: biết bài đủ tốt để nộp chưa · Dũng: xác nhận phần nào còn thiếu theo tiêu chí · Linh: nhận phản hồi cụ thể, kịp thời | **"Biết bài đã đủ tốt để nộp chưa"** | Hai cách còn lại gần với mô tả việc solution làm; job phải còn tồn tại khi bỏ feature |
+| Tín hiệu bác bỏ | Vỹ: sát hạn, đã dùng AI trong lúc làm, chỉ cần pass · Dũng: đã có test tự động · Linh: quy trình nộp/chấm khác | **Gộp cả ba** | Mỗi nháp góp một cách giả thuyết có thể sai |
 
 ### 2.1 Solution — Gỡ solution khỏi hình thức cụ thể
 
@@ -46,7 +57,8 @@ Khi học viên bấm **Nộp bài** cho một bài lab, checkpoint hoặc submi
 | Học viên | Làm bài lab/checkpoint, tự quyết khi nào nộp | Không chắc bài đạt; mất điểm, phải bổ sung, trễ build phase | Nộp yên tâm hơn, ít làm lại |
 | TA | Chấm bài theo rubric, trả lời câu hỏi về đề | Chấm lại các lỗi lặp; bị hỏi dồn sát hạn; chấm trễ | Bớt lỗi cơ bản, bớt câu hỏi lặp |
 | Giảng viên (người viết đề & rubric) | Thiết kế đề và tiêu chí chấm | Rubric định tính bị hiểu nhiều kiểu → chất lượng bài không đều | Bài nộp bám kỳ vọng hơn; nhìn ra tiêu chí bị hiểu sai |
-| Bạn cùng lớp / cùng nhóm | Bị hỏi "bài bạn làm thế nào", so bài | Mất thời gian; rủi ro chép bài | Gián tiếp, ít bị hỏi hơn |
+| Bạn cùng lớp / cùng nhóm | Bị hỏi "bài bạn làm thế nào", so bài | Mất thời gian; có thể hiểu sai rubric; rủi ro chép bài | Gián tiếp, ít bị hỏi hơn |
+| Quản trị khóa học | Theo dõi deadline, tiến độ và chất lượng submission | Nhiều bài phải nộp lại/bổ sung, tiến độ build phase bị kéo dài | Tiến độ lớp đều hơn |
 
 **Actor nhóm chọn để điều tra trước:** Học viên.
 
@@ -63,6 +75,9 @@ Tình huống bắt đầu: học viên vừa làm xong một bài lab/checkpoin
 
 **JTBD Hypothesis:** Khi **tôi vừa làm xong bài và sắp tới hạn**, tôi muốn **biết bài đã đủ tốt để nộp chưa**, để có thể **dừng làm, yên tâm chuyển sang việc tiếp theo mà không bị trừ điểm hay phải làm lại**.
 
+- **Emotional job:** giảm cảm giác may rủi khi bấm nộp, tránh bị trừ điểm oan dù đã bỏ nhiều công sức.
+- **Social job:** giữ hình ảnh người học có trách nhiệm, không làm mất thời gian của TA hay nhóm bằng lỗi cơ bản lặp lại.
+
 *Kiểm tra:* job này vẫn tồn tại nếu bỏ AI Tutor khỏi bối cảnh.
 
 ### 2.5 Pain — Các cách giải thích cạnh tranh
@@ -76,7 +91,8 @@ Tình huống bắt đầu: học viên vừa làm xong một bài lab/checkpoin
 **Các giải thích khác được ghi nhận (chưa điều tra trước):**
 
 - **C — động lực thấp:** học viên chỉ cần vượt ngưỡng pass, không tối ưu theo từng tiêu chí.
-- **D — đã tự giải quyết:** học viên đã dùng AI trong IDE/ChatGPT/Claude để soát theo rubric ngay trong lúc làm, nên lúc bấm nộp không còn là điểm vướng.
+- **D — đã tự giải quyết:** học viên đã dùng AI trong IDE/ChatGPT/Claude để soát theo rubric ngay trong lúc làm, hoặc bài đã có test tự động báo đạt/không đạt, nên lúc bấm nộp không còn là điểm vướng.
+- **E — không tin phản hồi:** học viên có nguồn góp ý (bạn, TA, AI bên ngoài) nhưng không biết nguồn nào đáng tin — bạn có thể hiểu sai rubric, TA phản hồi muộn, AI khẳng định chắc chắn mà không có căn cứ — nên vẫn không dám quyết định sửa.
 
 **Giả thuyết nhóm chọn để điều tra trước:** **A**
 
@@ -88,10 +104,11 @@ Tình huống bắt đầu: học viên vừa làm xong một bài lab/checkpoin
 | --- | --- | --- |
 | Situation có thật | Kể được một bài cụ thể trong 7 ngày, chỉ ra đúng tiêu chí/phần khiến họ không chắc | Không nhớ ra bài nào; "bài nào mình cũng chắc" |
 | Pain có ý nghĩa | Đã từng mất điểm, phải bổ sung hoặc trượt checkpoint vì hiểu lệch đề / sót tiêu chí dù bài chạy được; kể có cảm xúc rõ | "Qua là được"; không nhớ lần nào bị trừ điểm vì việc này |
-| Workaround tồn tại | Đã tự dò rubric, hỏi bạn/TA/kênh lớp, nhờ AI bên ngoài chấm thử; mô tả được tốn bao nhiêu thời gian | Không làm gì, nộp luôn; hoặc workaround hiện tại đã đủ tốt (→ ủng hộ D) |
+| Workaround tồn tại | Đã tự dò rubric, hỏi bạn/TA/kênh lớp, copy đề + bài sang AI bên ngoài nhờ chấm thử; mô tả được tốn bao nhiêu bước, bao nhiêu thời gian | Không làm gì, nộp luôn; workaround hiện tại đã đủ tốt; hoặc test tự động đã báo đạt/không đạt rõ ràng (→ D) |
 | Consequence tồn tại | Bị trừ điểm, phải làm lại, lỗi kéo sang mốc build phase sau | Không có hậu quả đáng kể; feedback muộn cũng không ảnh hưởng |
 | Pattern có lặp | Xảy ra ở nhiều bài gần đây, nhất là bài có tiêu chí định tính | Chỉ một lần, do một bài đặc biệt |
 | (Kiểm tra B) Thời gian còn lại khi xong bài | Ở bài gần nhất xong trước hạn vài giờ, còn kịp sửa | Lần gần nhất xong sát hạn vài phút, không thể sửa thêm |
+| (Kiểm tra E) Độ tin vào nguồn góp ý | Kể được lần đã nhận góp ý cụ thể và thật sự sửa bài theo đó | Có góp ý nhưng bỏ qua vì không tin, hoặc góp ý mâu thuẫn nhau |
 
 ### 2.7 Chốt Problem Hypothesis và park solution
 
@@ -107,7 +124,9 @@ Tình huống bắt đầu: học viên vừa làm xong một bài lab/checkpoin
 **Điều gì có thể khiến nhóm sửa hoặc bác bỏ giả thuyết:**
 
 - Phần lớn người được phỏng vấn xong bài sát hạn vài phút → chuyển sang B.
-- Họ đã soát bài bằng AI trong lúc làm và thấy đủ tốt → chuyển sang D, trigger "lúc bấm nộp" đến quá muộn.
+- Họ đã soát bài bằng AI trong lúc làm và thấy đủ tốt, hoặc bài đã có test tự động rõ ràng → chuyển sang D, trigger "lúc bấm nộp" đến quá muộn.
+- Quy trình nộp/chấm khác với giả định (bài bị khóa trước hạn, TA chấm theo cách khác rubric) → bước kiểm tra lúc nộp không ảnh hưởng được quyết định sửa bài.
+- Họ có góp ý nhưng không dùng vì không tin nguồn nào → chuyển sang E.
 - Không ai nhớ được lần bị trừ điểm vì sót tiêu chí, hoặc chỉ quan tâm qua ngưỡng pass → pain không đủ quan trọng (C).
 - Họ không chắc vì đề/rubric viết mơ hồ → actor sở hữu pain chính có thể là giảng viên, hướng giải có thể là sửa rubric.
 
@@ -116,12 +135,12 @@ Tình huống bắt đầu: học viên vừa làm xong một bài lab/checkpoin
 | Hướng giải quyết có thể có | AI / Không sử dụng AI |
 | --- | --- |
 | 1. AI chấm sơ bộ theo rubric lúc bấm nộp (directive gốc) | AI |
-| 2. Checklist tự kiểm tra đi kèm mỗi đề bài, viết lại từ rubric thành câu hỏi có/không | Không sử dụng AI |
+| 2. Checklist tự kiểm tra viết lại từ rubric thành câu hỏi có/không, hiện ngay trước nút nộp, học viên tự tick từng mục | Không sử dụng AI |
 | 3. Bài mẫu "đạt" và "chưa đạt" kèm chú thích cho các tiêu chí định tính | Không sử dụng AI |
 | 4. Khung giờ TA trả lời câu hỏi về đề trước hạn nộp / FAQ các lỗi hay gặp từ đợt trước | Không sử dụng AI |
 | 5. Trợ lý AI soát theo rubric ngay trong lúc làm bài (trong IDE/notebook), không đợi lúc nộp | AI |
-| 6. AI giải thích tiêu chí rubric khi học viên hỏi ("mức đạt tốt của tiêu chí này trông thế nào?") | AI |
-| 7. Đổi cơ chế nộp: cho nộp bản nháp sớm để nhận feedback nhanh trước bản chính thức | Không sử dụng AI |
+| 6. AI phân tích đề ngay khi mở đề: rút ra yêu cầu ngầm và các chỗ dễ mất điểm thành checklist để bám theo từ đầu | AI |
+| 7. Cho nộp bản nháp sớm để hệ thống chạy kiểm tra tự động (cấu trúc file, mục bắt buộc, test case cơ bản) trước bản chính thức | Không sử dụng AI |
 
 ## 3. Conversation Guide — phiên bản cuối (đã sửa sau phỏng vấn)
 
@@ -181,7 +200,7 @@ Tình huống bắt đầu: học viên vừa làm xong một bài lab/checkpoin
 | Chặng | AI đã giúp gì | Điểm sai / hời hợt của AI | Mình đã tự sửa thế nào |
 | --- | --- | --- | --- |
 | Chọn case | Claude so sánh 6 case theo ràng buộc của lab, gợi ý Case 1 | ……… | ……… |
-| Chặng 1 | Claude review bản nháp cá nhân (chỉ ra job đang viết lại solution, pain viết như fact, thiếu Actor/Capability/Parking Lot) và viết lại bản hoàn chỉnh Problem Hypothesis từ bản nháp | ……… | ……… |
+| Chặng 1 | Claude review nháp cá nhân của Vỹ (chỉ ra job đang viết lại solution, pain viết như fact, thiếu Actor/Capability/Parking Lot), viết lại nháp đó theo mẫu, so sánh 3 nháp của nhóm và đề xuất các điểm chốt; nhóm duyệt và dùng làm bản hội tụ | ……… | ……… |
 | Chặng 2 | ……… | ……… | ……… |
 | Chặng 4 | ……… | ……… | ……… |
 
