@@ -1,19 +1,8 @@
 # K5 · Track 1 · Day 17 — Product Discovery: Finding and Validating Pain Points
 
-## 1. Thông tin cá nhân và nhóm
+## 1. Case đã chọn
 
-| Mục | Nội dung |
-| --- | --- |
-| Tên nhóm | DLV |
-| Case đã chọn | Case 1 — AI Tutor: Chấm nhanh bài nộp |
-
-**Thành viên nhóm:**
-
-| STT | Họ và tên | MHV |
-| --- | --- | --- |
-| 1 | Đỗ Hồng Vỹ | 2A202604107 |
-| 2 | Tạ Tiến Dũng | 2A202603526 |
-| 3 | Nguyễn Thị Khánh Linh | 2A202603845 |
+**Case 1 — AI Tutor: Chấm nhanh bài nộp** (một trong 6 case của lab). Nhóm **DLV** — danh sách thành viên ở [TEAM.md](TEAM.md).
 
 ## 2. Problem Hypothesis Brief (kết quả Chặng 1 của nhóm)
 
@@ -331,35 +320,40 @@ Câu hỏi hiệu quả nhất của mình là câu hỏi ở mốc **01:11**, v
 
 ## 5. AI Support Log
 
-| Chặng | AI đã giúp gì | Điểm sai / hời hợt của AI | Mình đã tự sửa thế nào |
-| --- | --- | --- | --- |
-| Chọn case | Claude so sánh 6 case theo ràng buộc của lab, gợi ý Case 1 | AI chỉ đọc 6 file lab, chưa đọc slide và các bài học; nhận định "dễ tuyển người đúng tiêu chí" dựa trên giả định, không có dữ liệu; chưa tính khả năng nhiều nhóm cùng chọn Case 1 | Nhóm tự quyết chọn Case 1 vì cả lớp nộp lab hằng ngày; giả định tuyển người được kiểm chứng khi tuyển được P1 đúng tiêu chí ngay trong buổi |
-| Chặng 1 | Claude review nháp cá nhân của Vỹ (chỉ ra job đang viết lại solution, pain viết như fact, thiếu Actor/Capability/Parking Lot), viết lại nháp đó theo mẫu, so sánh 3 nháp của nhóm và đề xuất các điểm chốt; nhóm duyệt và dùng làm bản hội tụ | AI viết lại gần như toàn bộ nháp của Vỹ, khiến nháp không còn thể hiện suy luận độc lập; AI đề xuất chốt 4 điểm hội tụ khi chưa có ý kiến của Dũng và Linh; Problem Hypothesis mặc định bài được chấm theo rubric/TA, bỏ qua việc lab có test tự động | Giữ bản nháp viết tay ban đầu trong lịch sử git (commit `2691c1b`); ghi rõ phần AI làm trong log này; giả định về cách chấm được sửa sau phỏng vấn P1 (thêm nhánh F ở mục 2.5) |
-| Chặng 2 | Claude soạn Big 3, Conversation Guide phiên bản 1, bảng phân công và phần chuẩn bị riêng cho từng người dựa trên Problem Hypothesis đã chốt; nhóm rà lại câu hỏi dẫn dắt | Guide v1 không có câu hỏi "bài được chấm thế nào", nên không lường trước trường hợp đã có test tự động; story opener có cụm "còn băn khoăn" hơi dẫn dắt cảm xúc; guide chưa được chạy thử trước khi phỏng vấn | Sau P1, thêm câu hỏi về cách chấm và đưa câu hậu quả thành bắt buộc (guide v2); cụm "còn băn khoăn" chưa sửa, nhóm theo dõi tiếp ở P2, P3 |
-| Chặng 3 | Vỹ: Claude sắp transcript bản ghi P1 (do Vỹ cung cấp) vào Interview Record, giữ nguyên lời người tham gia kèm mốc thời gian, tách phần diễn giải theo giả thuyết A–E; không thêm chi tiết ngoài transcript | AI không nghe được bản ghi; ghi chép phụ thuộc vào transcript (đã lược tạp âm) nên câu trích dẫn có thể lệch lời gốc | Chỉ dùng đúng nội dung transcript, không thêm chi tiết; mọi câu trích dẫn đều kèm mốc thời gian để đối chiếu với bản ghi; feature request của P1 được tách riêng, không tính là evidence |
-| Chặng 4 | Claude rà transcript P1 để chỉ ra chỗ hỏi gộp, câu có/không, bỏ lỡ Anchor/Dig, rồi sửa Conversation Guide thành phiên bản 2 và ghi bảng "Thay đổi"; Practice Reflection do từng người tự viết | AI đề xuất sửa guide chỉ dựa trên 1 cuộc phỏng vấn (P1), dễ khái quát hoá nhánh F từ một người | Ghi rõ guide là "phiên bản 2 sau P1" và F chỉ là quan sát từ một người, chờ đối chiếu P2, P3; Practice Reflection do Vỹ tự viết, AI chỉ chỉnh trình bày và sửa 2 chỗ lệch transcript (mốc "01:46", cụm "đã pass hết") |
+| Chặng | Ai dùng | AI đã giúp gì | Điểm sai / hời hợt của AI | Nhóm đã tự sửa thế nào |
+| --- | --- | --- | --- | --- |
+| Chọn case | Vỹ | Claude so sánh 6 case theo ràng buộc của lab, gợi ý Case 1 | AI chỉ đọc 6 file lab, chưa đọc slide và các bài học; nhận định "dễ tuyển người đúng tiêu chí" dựa trên giả định, không có dữ liệu; chưa tính khả năng nhiều nhóm cùng chọn Case 1 | Nhóm tự quyết chọn Case 1 vì cả lớp nộp lab hằng ngày; giả định tuyển người được kiểm chứng khi tuyển được P1 đúng tiêu chí ngay trong buổi |
+| Chặng 1 | Vỹ (nhóm duyệt bản hội tụ) | Claude review nháp cá nhân của Vỹ (chỉ ra job đang viết lại solution, pain viết như fact, thiếu Actor/Capability/Parking Lot), viết lại nháp đó theo mẫu, so sánh 3 nháp của nhóm và đề xuất các điểm chốt; nhóm duyệt và dùng làm bản hội tụ | AI viết lại gần như toàn bộ nháp của Vỹ, khiến nháp không còn thể hiện suy luận độc lập; AI đề xuất chốt 4 điểm hội tụ khi chưa có ý kiến của Dũng và Linh; Problem Hypothesis mặc định bài được chấm theo rubric/TA, bỏ qua việc lab có test tự động | Giữ bản nháp viết tay ban đầu trong lịch sử git (commit `2691c1b`); ghi rõ phần AI làm trong log này; giả định về cách chấm được sửa sau phỏng vấn P1 (thêm nhánh F ở mục 2.5) |
+| Chặng 2 | Vỹ | Claude soạn Big 3, Conversation Guide phiên bản 1, bảng phân công và phần chuẩn bị riêng cho từng người dựa trên Problem Hypothesis đã chốt; nhóm rà lại câu hỏi dẫn dắt | Guide v1 không có câu hỏi "bài được chấm thế nào", nên không lường trước trường hợp đã có test tự động; story opener có cụm "còn băn khoăn" hơi dẫn dắt cảm xúc; guide chưa được chạy thử trước khi phỏng vấn | Sau P1, thêm câu hỏi về cách chấm và đưa câu hậu quả thành bắt buộc (guide v2); cụm "còn băn khoăn" chưa sửa, nhóm theo dõi tiếp ở P2, P3 |
+| Chặng 3 | Vỹ | Claude sắp transcript bản ghi P1 (do Vỹ cung cấp) vào Interview Record, giữ nguyên lời người tham gia kèm mốc thời gian, tách phần diễn giải theo giả thuyết A–E; không thêm chi tiết ngoài transcript | AI không nghe được bản ghi; ghi chép phụ thuộc vào transcript (đã lược tạp âm) nên câu trích dẫn có thể lệch lời gốc | Chỉ dùng đúng nội dung transcript, không thêm chi tiết; mọi câu trích dẫn đều kèm mốc thời gian để đối chiếu với bản ghi; feature request của P1 được tách riêng, không tính là evidence |
+| Chặng 4 | Vỹ | Claude rà transcript P1 để chỉ ra chỗ hỏi gộp, câu có/không, bỏ lỡ Anchor/Dig, rồi sửa Conversation Guide thành phiên bản 2 và ghi bảng "Thay đổi"; Practice Reflection do từng người tự viết | AI đề xuất sửa guide chỉ dựa trên 1 cuộc phỏng vấn (P1), dễ khái quát hoá nhánh F từ một người | Ghi rõ guide là "phiên bản 2 sau P1" và F chỉ là quan sát từ một người, chờ đối chiếu P2, P3; Practice Reflection do Vỹ tự viết, AI chỉ chỉnh trình bày và sửa 2 chỗ lệch transcript (mốc "01:46", cụm "đã pass hết") |
 
 > AI không được dùng để tạo interview data, bịa quote hay viết reflection thay cho việc tự nghe lại cuộc phỏng vấn.
 
 ## Cấu trúc repo
 
 ```
-README.md                      # 5 phần theo yêu cầu Chặng 4
+TEAM.md                                   # tên nhóm, họ tên và mã học viên từng người
+README.md                                 # 5 phần theo yêu cầu Chặng 4
 interview/
-├── notes.md                   # Interview Record của 3 lượt phỏng vấn (mỗi người một phần)
-├── recording-link.md          # link bản ghi của 3 lượt (hoặc file recording-P1/P2/P3.m4a)
-└── prep/HoVaTen-MSSV.md       # phần chuẩn bị riêng của từng người (Chặng 2)
-drafts/HoVaTen-MSSV.md         # nháp cá nhân Chặng 1 (trước khi nhóm hội tụ)
+├── 2A202604107-notes.md                  # Interview Record — Đỗ Hồng Vỹ (P1)
+├── 2A202604107-recording-link.md
+├── 2A202603526-notes.md                  # Interview Record — Tạ Tiến Dũng (P2)
+├── 2A202603526-recording-link.md
+├── 2A202603845-notes.md                  # Interview Record — Nguyễn Thị Khánh Linh (P3)
+├── 2A202603845-recording-link.md
+└── prep/HoVaTen-MSSV.md                  # phần chuẩn bị riêng của từng người (Chặng 2)
+drafts/HoVaTen-MSSV.md                    # nháp cá nhân Chặng 1 (trước khi nhóm hội tụ)
 ```
 
 ## Kiểm tra trước khi nộp (hạn 23:59 ngày 1/12)
 
-- [ ] Tên repo đúng format `K5-Track1-D17-...` (tên hiện tại `K5-Track1-Day17-DLV` chưa đúng — đổi trong Settings của repo).
+- [x] Repo đúng tên `K5-Track1-Day17-DLV`.
+- [x] TEAM.md đủ họ tên và mã học viên của cả nhóm.
 - [x] README.md đủ năm phần.
-- [ ] `interview/notes.md` có đủ 3 Interview Record, mỗi phần do chính interviewer điền.
-- [ ] Bản ghi hoặc recording link của cả 3 lượt mở được với giảng viên/TA (không công khai).
-- [ ] Cả 3 người được phỏng vấn đã đồng ý cho ghi lại.
-- [ ] Conversation Guide không làm lộ solution và **đã được sửa sau phỏng vấn** (bảng "Thay đổi" có nội dung, xoá dòng trạng thái).
-- [ ] Practice Reflection của cả 3 người đã điền.
-- [ ] AI Support Log đã điền cột "Điểm sai / hời hợt" và "Mình đã tự sửa thế nào".
-- [ ] Dán link repo vào bài **Lab Submission**.
+- [ ] Mỗi thành viên có file `interview/MãHọcViên-notes.md` của chính lượt mình làm interviewer — Vỹ ✅ · Dũng ☐ · Linh ☐
+- [ ] Bản ghi hoặc recording link của từng người mở được với giảng viên/TA, không công khai — Vỹ ✅ · Dũng ☐ · Linh ☐
+- [ ] Người được phỏng vấn đã đồng ý cho ghi lại — P1 ✅ · P2 ☐ · P3 ☐
+- [x] Conversation Guide không làm lộ solution và đã được sửa sau phỏng vấn (phiên bản 2).
+- [ ] Practice Reflection của từng người — Vỹ ✅ · Dũng ☐ · Linh ☐
+- [ ] Mỗi thành viên dán link `https://github.com/Do-Hong-Vy/K5-Track1-Day17-DLV` vào bài **Lab Submission**.

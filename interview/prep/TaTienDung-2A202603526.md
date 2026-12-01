@@ -12,7 +12,7 @@
 
 - [ ] Đọc lại Conversation Guide chung ở README mục 3 (Big 3, kịch bản 15 phút, ba phản xạ).
 - [ ] Điện thoại sạc pin, bật thử ghi âm 5 giây; bật đồng hồ bấm giờ.
-- [ ] Mở sẵn file `interview/notes.md` (phần của mình) để ghi.
+- [ ] Mở sẵn file `interview/2A202603526-notes.md` để ghi.
 - [ ] Nhẩm lại danh sách **từ không được nói**: AI, AI Tutor, chấm tự động, chấm sơ bộ, tính năng, app, "bạn có muốn…", "nếu có… bạn có dùng không".
 - [ ] **Không** cho người tham gia xem solution directive hay README.
 
@@ -51,8 +51,8 @@ Nghe thấy lời khen → **Deflect**. Nghe "thường thì / chắc sẽ" → 
 
 ## Sau phỏng vấn (10 phút)
 
-- [ ] Dừng ghi âm, lưu file thành `interview/recording-Px.m4a` theo mã người tham gia của mình (hoặc điền link vào `interview/recording-link.md` nếu lưu trên Drive, không để công khai).
-- [ ] Điền phần của mình trong `interview/notes.md` ngay khi còn nhớ: **facts trước** (lời nói, hành vi, workaround, hậu quả), **diễn giải sau**.
+- [ ] Dừng ghi âm, lưu file thành `interview/2A202603526-recording.m4a` (hoặc điền link vào `interview/2A202603526-recording-link.md` nếu lưu trên Drive, không để công khai).
+- [ ] Điền `interview/2A202603526-notes.md` ngay khi còn nhớ: **facts trước** (lời nói, hành vi, workaround, hậu quả), **diễn giải sau**.
 - [ ] Ghi ít nhất một **exact quote** và một điều **trái giả thuyết** (nếu có).
 - [ ] Ghi lại một câu hỏi đã mở được câu chuyện thật và một chỗ mình đã dẫn dắt / hỏi chung / bỏ lỡ tín hiệu — mang về nhóm cho Chặng 4.
 - [ ] Lưu tên và cách liên lạc của người tham gia (nếu họ đồng ý) để mời thử prototype ngày 19.
