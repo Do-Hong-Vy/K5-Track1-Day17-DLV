@@ -1,6 +1,6 @@
 # K5 · Track 1 · Day 17 — Product Discovery: Finding and Validating Pain Points
 
-## 1. Thông tin nhóm
+## 1. Thông tin cá nhân và nhóm
 
 | Mục | Nội dung |
 | --- | --- |
@@ -9,7 +9,7 @@
 
 **Thành viên nhóm:**
 
-| STT | Họ và tên | MSSV |
+| STT | Họ và tên | MHV |
 | --- | --- | --- |
 | 1 | Đỗ Hồng Vỹ | 2A202604107 |
 | 2 | Tạ Tiến Dũng | 2A202603526 |
@@ -147,11 +147,11 @@ Tình huống bắt đầu: học viên vừa làm xong một bài lab/checkpoin
 | 6. AI phân tích đề ngay khi mở đề: rút ra yêu cầu ngầm và các chỗ dễ mất điểm thành checklist để bám theo từ đầu | AI |
 | 7. Cho nộp bản nháp sớm để hệ thống chạy kiểm tra tự động (cấu trúc file, mục bắt buộc, test case cơ bản) trước bản chính thức | Không sử dụng AI |
 
-## 3. Conversation Guide
+## 3. Conversation Guide phiên bản cuối
 
-> **Trạng thái:** phiên bản 1 (Chặng 2, trước phỏng vấn). Sau Chặng 3, nhóm sửa trực tiếp vào đây và ghi lại từng chỗ sửa ở bảng "Thay đổi so với guide trước phỏng vấn".
+> ⚠️ **Trạng thái:** đang là phiên bản 1 (Chặng 2, trước phỏng vấn). Sau Chặng 3, nhóm sửa trực tiếp vào đây và ghi từng chỗ sửa ở bảng "Thay đổi so với guide trước phỏng vấn" — guide không thay đổi sau phỏng vấn sẽ trượt Gate 4. Xoá dòng trạng thái này khi đã sửa xong.
 >
-> Phần chuẩn bị riêng của từng người phỏng vấn: [Vỹ](interview/DoHongVy-2A202604107/prep.md) · [Dũng](interview/TaTienDung-2A202603526/prep.md) · [Linh](interview/NguyenThiKhanhLinh-2A202603845/prep.md)
+> Phần chuẩn bị riêng của từng người phỏng vấn: [Vỹ](interview/prep/DoHongVy-2A202604107.md) · [Dũng](interview/prep/TaTienDung-2A202603526.md) · [Linh](interview/prep/NguyenThiKhanhLinh-2A202603845.md)
 
 ### Big 3 — điều quan trọng nhất cần học
 
@@ -256,12 +256,25 @@ Ai cũng hỏi đủ Big 3; "nhánh lắng nghe kỹ" chỉ là chỗ mình đà
 
 ## 4. Practice Reflection
 
-1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?**
-   ………
-2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?**
-   ………
-3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?**
-   ………
+> Mỗi thành viên **tự viết** phần của mình sau khi nghe lại bản ghi — không dùng AI viết thay.
+
+### Đỗ Hồng Vỹ · 2A202604107
+
+1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?** ………
+2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?** ………
+3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?** ………
+
+### Tạ Tiến Dũng · 2A202603526
+
+1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?** ………
+2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?** ………
+3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?** ………
+
+### Nguyễn Thị Khánh Linh · 2A202603845
+
+1. **Câu hỏi nào đã giúp user kể một tình huống cụ thể?** ………
+2. **Chỗ nào mình cần làm tốt hơn ở lần phỏng vấn thật?** ………
+3. **Sau khi phỏng vấn, nhóm đã sửa Conversation Guide ở đâu và vì sao?** ………
 
 ## 5. AI Support Log
 
@@ -276,9 +289,23 @@ Ai cũng hỏi đủ Big 3; "nhánh lắng nghe kỹ" chỉ là chỗ mình đà
 
 ## Cấu trúc repo
 
-- `README.md` — file này
-- `drafts/HoVaTen-MSSV.md` — nháp cá nhân Chặng 1 của từng thành viên (trước khi nhóm hội tụ)
-- `interview/HoVaTen-MSSV/` — thư mục riêng của từng người phỏng vấn:
-  - `prep.md` — phần chuẩn bị riêng (hồ sơ cần tìm, nhánh giả thuyết lắng nghe, câu đào sâu, checklist trước/sau)
-  - `notes.md` — Interview Record của lượt mình làm interviewer
-  - `recording.m4a` (hoặc `.mp3` / `.mp4`) **hoặc** `recording-link.md` nếu bản ghi lưu trên Drive
+```
+README.md                      # 5 phần theo yêu cầu Chặng 4
+interview/
+├── notes.md                   # Interview Record của 3 lượt phỏng vấn (mỗi người một phần)
+├── recording-link.md          # link bản ghi của 3 lượt (hoặc file recording-P1/P2/P3.m4a)
+└── prep/HoVaTen-MSSV.md       # phần chuẩn bị riêng của từng người (Chặng 2)
+drafts/HoVaTen-MSSV.md         # nháp cá nhân Chặng 1 (trước khi nhóm hội tụ)
+```
+
+## Kiểm tra trước khi nộp (hạn 23:59 ngày 1/12)
+
+- [ ] Tên repo đúng format `K5-Track1-D17-...` (tên hiện tại `K5-Track1-Day17-DLV` chưa đúng — đổi trong Settings của repo).
+- [x] README.md đủ năm phần.
+- [ ] `interview/notes.md` có đủ 3 Interview Record, mỗi phần do chính interviewer điền.
+- [ ] Bản ghi hoặc recording link của cả 3 lượt mở được với giảng viên/TA (không công khai).
+- [ ] Cả 3 người được phỏng vấn đã đồng ý cho ghi lại.
+- [ ] Conversation Guide không làm lộ solution và **đã được sửa sau phỏng vấn** (bảng "Thay đổi" có nội dung, xoá dòng trạng thái).
+- [ ] Practice Reflection của cả 3 người đã điền.
+- [ ] AI Support Log đã điền cột "Điểm sai / hời hợt" và "Mình đã tự sửa thế nào".
+- [ ] Dán link repo vào bài **Lab Submission**.
