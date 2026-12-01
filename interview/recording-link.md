@@ -5,6 +5,6 @@
 
 | Interviewer | MSSV | Người tham gia | Link bản ghi | Đã xin phép ghi âm |
 | --- | --- | --- | --- | --- |
-| Đỗ Hồng Vỹ | 2A202604107 | P1 | ……… | Có / Không |
+| Đỗ Hồng Vỹ | 2A202604107 | P1 | [Bản ghi P1](https://drive.google.com/file/d/1MX1tPHwgYTFZzSCzfSpSTvKipt1UFPi4/view?usp=sharing) | Có / Không |
 | Tạ Tiến Dũng | 2A202603526 | P2 | ……… | Có / Không |
 | Nguyễn Thị Khánh Linh | 2A202603845 | P3 | ……… | Có / Không |
