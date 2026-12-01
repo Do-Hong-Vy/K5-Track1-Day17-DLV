@@ -311,7 +311,11 @@ Ai cũng hỏi đủ Big 3; "nhánh lắng nghe kỹ" chỉ là chỗ mình đà
 
 #### 1. Qua cuộc phỏng vấn, mình nhìn ra điều gì mới về người dùng hoặc về giả thuyết?
 
-☐ *Vỹ tự viết.*
+Qua buổi phỏng vấn P1, mình nhận ra giả thuyết ban đầu (Pain A — không biết bài đang ở mức nào so với tiêu chí định tính) chưa phản ánh đúng bối cảnh của các bài lab hiện tại và cần được điều chỉnh:
+
+- **Test tự động đã giải quyết câu hỏi "đạt chưa" (làm yếu Pain A, ủng hộ nhánh D):** Ở bài lab P1 vừa làm (01:26–02:30), hệ thống đã có sẵn các checkpoint và bộ test case cho ra điểm rõ ràng. Chỉ cần chạy test là P1 biết ngay chỗ nào sai để sửa và có đủ điểm qua checkpoint hay chưa, chứ không rơi vào trạng thái mù mờ về tiêu chí định tính như giả thuyết ban đầu của nhóm.
+- **Nỗi băn khoăn thực sự chuyển sang việc "làm chủ bài nộp" (phát hiện nhánh F và củng cố nhánh E):** Dù đã có điểm test, P1 vẫn thấy khó khăn nhất ở bước tự đánh giá — không phải vì lo thiếu điểm, mà vì không nắm hết chi tiết bài lab và không chắc mình có thực sự hiểu / tin phần do AI làm giúp hay không (01:26, 02:54, 07:10). Vì không tin hoàn toàn vào AI (nhánh E), bạn phải tự nghĩ cách hỏi ngược AI "bằng chứng nằm ở đâu" để mở code/log kiểm tra bằng mắt (03:56), hoặc nhờ AI đặt câu hỏi lại để tự kiểm tra độ hiểu (03:21).
+- **Yếu tố thời gian vẫn là nút thắt ở các lần nộp vội (tín hiệu nhánh B) và còn thiếu bằng chứng về hậu quả:** Bình thường P1 làm khá nhanh và nộp trước 4–5 tiếng (02:37), nhưng ở những bài từng bị sát giờ (06:09–06:32), bạn đành phó mặc cho AI tự quyết định rồi bấm nộp luôn dù biết chưa ổn, và sau đó cũng không xem lại hết (06:44). Ngoài ra, vì trong buổi này mình chưa hỏi tới việc bị trừ điểm hay nhận xét của TA nên hậu quả thực tế của việc không hiểu sâu bài làm vẫn là một khoảng trống chưa được kiểm chứng.
 
 #### 2. Câu hỏi nào đã giúp người dùng kể một tình huống cụ thể? Chỗ nào mình đã dẫn dắt hoặc bỏ lỡ tín hiệu?
 
@@ -338,7 +342,11 @@ Câu hỏi hiệu quả nhất của mình là câu hỏi ở mốc **01:11**, v
 
 #### 3. Nếu phỏng vấn lại, mình sẽ đổi gì: hỏi ai, hỏi gì?
 
-**Hỏi ai:** ☐ *Vỹ tự viết.*
+**Hỏi ai:** Nếu được phỏng vấn lại (hoặc kiểm chứng tiếp ở Ngày 19), mình sẽ ưu tiên chọn đúng 3 đối tượng sau để vá các khoảng trống còn lại từ P1:
+
+- **Học viên vừa nộp một bài không có test tự động** (như bài báo cáo, thiết kế kiến trúc hoặc submission của build phase do TA chấm tay theo rubric định tính) — để kiểm tra xem khi không còn test case báo điểm sẵn, Pain A có thực sự xuất hiện trở lại hay không.
+- **Học viên thực sự từng nộp sát hạn hoặc từng bị trừ điểm / phải bổ sung bài** — ở P1 mình gặp một bạn thường nộp trước 4–5 tiếng và chưa khai thác được hậu quả điểm số, nên cần phỏng vấn đúng hồ sơ có trải nghiệm trượt checkpoint / bị trừ điểm để xác thực mức độ nghiêm trọng của pain (cũng như phân biệt giữa Pain A và Pain B).
+- **TA trực tiếp chấm bài** (nếu tiếp tục làm fieldwork mở rộng): Vì từ phía học viên (như P2 cũng ghi nhận không thấy điểm chi tiết từng tiêu chí), nếu hỏi thêm TA mình sẽ biết được lỗi lặp lại phổ biến của học viên khi nộp bài thực chất nằm ở đâu (sót tiêu chí rubric, hiểu sai đề, hay lạm dụng AI làm hộ mà không hiểu bài).
 
 **Hỏi gì** (các câu nhóm đã sửa trong Conversation Guide sau buổi của mình):
 
@@ -412,5 +420,5 @@ drafts/HoVaTen-MSSV.md                    # nháp cá nhân Chặng 1 (trước 
 - [ ] Người được phỏng vấn đã đồng ý cho ghi lại — P1 ✅ · P2 ✅ · P3 ☐
 - [x] Conversation Guide không làm lộ solution và đã được sửa sau phỏng vấn (phiên bản 2).
 - [ ] Insight Summary có bằng chứng nguyên văn và ghi rõ giả thuyết được ủng hộ / bị bác bỏ / chưa rõ — còn thiếu P3 và quote P2
-- [ ] Reflection 3 câu mới của từng người — Vỹ ☐ (thiếu câu 1 và "hỏi ai") · Dũng ☐ (đang trả lời theo 3 câu cũ, cần viết lại theo 3 câu mới) · Linh ☐
+- [ ] Reflection 3 câu mới của từng người — Vỹ ✅ · Dũng ☐ (đang trả lời theo 3 câu cũ, cần viết lại theo 3 câu mới) · Linh ☐
 - [ ] Mỗi thành viên dán link `https://github.com/Do-Hong-Vy/K5-Track1-Day17-DLV` vào bài **Lab Submission**.
