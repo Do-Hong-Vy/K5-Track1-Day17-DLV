@@ -190,5 +190,6 @@ Tình huống bắt đầu: học viên vừa làm xong một bài lab/checkpoin
 ## Cấu trúc repo
 
 - `README.md` — file này
+- `drafts/HoVaTen-MSSV.md` — nháp cá nhân Chặng 1 của từng thành viên (trước khi nhóm hội tụ)
 - `interview/notes.md` — Interview Record của lượt mình làm interviewer
 - `interview/recording.m4a` (hoặc `.mp3` / `.mp4`) **hoặc** `interview/recording-link.md` nếu bản ghi lưu trên Drive
