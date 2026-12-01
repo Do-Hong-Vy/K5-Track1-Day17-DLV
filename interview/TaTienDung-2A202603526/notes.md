@@ -1,6 +1,6 @@
-# Interview Record
+# Interview Record — Tạ Tiến Dũng · 2A202603526
 
-**Mã người tham gia:** ……… · **Đúng tiêu chí tuyển:** Có / Không
+**Mã người tham gia:** P2 · **Đúng tiêu chí tuyển:** Có / Không
 
 **Ngày phỏng vấn:** ……… · **Thời lượng:** ……… phút · **Đã xin phép ghi âm:** Có / Không
 

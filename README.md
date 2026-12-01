@@ -147,33 +147,63 @@ Tình huống bắt đầu: học viên vừa làm xong một bài lab/checkpoin
 | 6. AI phân tích đề ngay khi mở đề: rút ra yêu cầu ngầm và các chỗ dễ mất điểm thành checklist để bám theo từ đầu | AI |
 | 7. Cho nộp bản nháp sớm để hệ thống chạy kiểm tra tự động (cấu trúc file, mục bắt buộc, test case cơ bản) trước bản chính thức | Không sử dụng AI |
 
-## 3. Conversation Guide — phiên bản cuối (đã sửa sau phỏng vấn)
+## 3. Conversation Guide
+
+> **Trạng thái:** phiên bản 1 (Chặng 2, trước phỏng vấn). Sau Chặng 3, nhóm sửa trực tiếp vào đây và ghi lại từng chỗ sửa ở bảng "Thay đổi so với guide trước phỏng vấn".
+>
+> Phần chuẩn bị riêng của từng người phỏng vấn: [Vỹ](interview/DoHongVy-2A202604107/prep.md) · [Dũng](interview/TaTienDung-2A202603526/prep.md) · [Linh](interview/NguyenThiKhanhLinh-2A202603845/prep.md)
 
 ### Big 3 — điều quan trọng nhất cần học
 
 | Điều cần học | Evidence cần tìm | Điều gì khiến nhóm xem lại giả thuyết? |
 | --- | --- | --- |
-| 1. | | |
-| 2. | | |
-| 3. (câu "đáng sợ") | | |
+| 1. **Pain A có thật và có hậu quả không?** Học viên có thực sự không chắc bài đạt ở một tiêu chí cụ thể, và việc đó đã gây hậu quả thật chưa? | Kể được một bài cụ thể trong 7 ngày, chỉ ra đúng phần/tiêu chí khiến mình băn khoăn; kể được lần bị trừ điểm, phải bổ sung hoặc phải sửa dồn vì hiểu lệch / sót yêu cầu | Không chỉ ra được phần nào cụ thể; băn khoăn nhưng kết quả vẫn ổn; không nhớ lần nào bị trừ điểm vì việc này (→ pain nhỏ) |
+| 2. **Hiện tại họ tự kiểm tra thế nào, và cách đó có đủ không?** | Các bước cụ thể đã làm trước khi nộp (dò rubric, hỏi bạn/TA, copy sang AI bên ngoài…), tốn bao lâu, sau đó có chắc hơn không; lần đã nhận góp ý mà không làm theo | Nộp luôn không kiểm tra; đã có cách đủ tốt (AI trong lúc làm, test tự động) (→ D); có góp ý nhưng bỏ qua vì không tin nguồn nào (→ E) |
+| 3. **(Câu "đáng sợ") Lúc làm xong bài, họ còn thời gian và có chịu sửa không?** | Ở bài gần nhất, xong trước hạn bao lâu; một lần cụ thể đã phát hiện chỗ thiếu trước khi nộp và đã sửa | Xong sát hạn vài phút, biết thiếu cũng không sửa được (→ B); chỉ cần qua ngưỡng, không quan tâm điểm từng tiêu chí (→ C) |
 
-**Tiêu chí tuyển người:** Chúng tôi cần nói chuyện với người đã ……… trong vòng ……… ngày gần đây.
+### Tuyển người
 
-**Recruitment check:** ………
+**Tiêu chí tuyển người:** Chúng tôi cần nói chuyện với người **ngoài nhóm** đã **nộp một bài lab, checkpoint hoặc submission build phase của khóa** trong vòng **7** ngày gần đây, và lúc nộp **còn băn khoăn chưa chắc bài đã đúng yêu cầu**.
 
-**Lời mở đầu:** ………
+**Recruitment check** (chỉ để tuyển đúng người, không tính là evidence):
 
-**Story opener:** Kể mình nghe về lần gần nhất ………?
+> "Trong 7 ngày qua bạn có nộp bài nào của khóa mà lúc bấm nộp vẫn còn băn khoăn không? Bài nào vậy?"
+
+Nếu không có → cảm ơn và báo giảng viên để đổi cặp.
+
+### Kịch bản phỏng vấn (15 phút)
+
+| Phút | Phần | Nội dung |
+| --- | --- | --- |
+| 0–1 | Lời mở đầu + xin ghi âm | Xem bên dưới. Chỉ bấm ghi khi người tham gia đồng ý. |
+| 1–2 | Recruitment check | Xác nhận đúng tiêu chí. |
+| 2–6 | Story opener | Để họ kể, mình chỉ hỏi "rồi sao nữa?". |
+| 6–13 | Big 3 | Hỏi theo câu chuyện đang kể, không đọc theo thứ tự cứng. |
+| 13–15 | Kết thúc | Câu hỏi mở cuối, xin liên lạc cho ngày 19, cảm ơn. |
+
+**Lời mở đầu:**
+
+> "Mình đang tìm hiểu xem các bạn trong khóa thực sự làm và nộp bài lab như thế nào, để hiểu chuyện gì diễn ra ngoài đời. Không có câu trả lời đúng hay sai, mình cũng không giới thiệu sản phẩm gì cả — mình chỉ muốn nghe câu chuyện thật của bạn. Mình xin phép ghi âm để nghe lại, bản ghi chỉ dùng cho bài học và không chia sẻ công khai. Bạn đồng ý chứ?"
+
+**Story opener:**
+
+> "Kể mình nghe về **lần gần nhất** bạn nộp một bài mà lúc đó còn băn khoăn — bài nào, và từ lúc làm gần xong tới lúc bấm nộp đã diễn ra như thế nào?"
 
 **Big 3 Questions:**
 
 | Điều cần học | Câu hỏi sẽ dùng |
 | --- | --- |
-| 1. | |
-| 2. | |
-| 3. | |
+| 1. Pain A + hậu quả | "Trong bài đó, phần nào làm bạn băn khoăn nhất? Lúc ấy bạn nghĩ gì về phần đó?" → "Sau khi có điểm hoặc nhận xét, phần đó ra sao?" → "Lần gần nhất bạn bị trừ điểm hay phải bổ sung bài là khi nào? Chuyện gì đã xảy ra?" |
+| 2. Workaround | "Ngay trước khi bấm nộp bài đó, bạn đã làm gì với bài?" → "Việc đó mất bao lâu?" → "Làm xong bạn thấy chắc hơn chưa? Vì sao?" → "Có lần nào bạn nhận được góp ý mà không làm theo không? Lần đó thế nào?" |
+| 3. Thời gian và việc sửa (đáng sợ) | "Bạn làm xong bài đó lúc nào, còn bao lâu nữa tới hạn?" → "Lần gần nhất bạn phát hiện bài còn thiếu ngay trước khi nộp là khi nào? Lúc đó bạn đã làm gì?" |
 
-**Probe bank:**
+**Kết thúc:**
+
+- "Về chuyện làm và nộp bài, còn điều gì mình chưa hỏi mà bạn thấy quan trọng không?"
+- "Ngày 19 nhóm mình có thể nhờ bạn thử một thứ khoảng 15 phút không? Cho mình xin cách liên lạc nhé."
+- "Bạn có biết ai khác trong lớp cũng hay gặp chuyện như vậy không?"
+
+### Probe bank — chỉ dùng khi cần đào sâu câu chuyện
 
 - "Lúc đó chuyện gì xảy ra tiếp theo?"
 - "Bạn đã làm gì?"
@@ -182,8 +212,41 @@ Tình huống bắt đầu: học viên vừa làm xong một bài lab/checkpoin
 - "Bạn đã thử cách nào khác chưa?"
 - "Việc đó kéo theo hậu quả gì?"
 - "Lần gần nhất trước đó là khi nào?"
+- "Bạn có thể mở lại bài/tin nhắn đó cho mình xem không?" (chỉ khi họ thoải mái)
 
-**Ba phản xạ khi data lệch:** Lời khen → Deflect · Câu chung chung / hứa tương lai → Anchor ("Lần gần nhất là khi nào?") · Feature request → Dig ("Điều đó giúp bạn làm được gì? Hiện tại bạn xử lý ra sao?")
+### Ba phản xạ khi data bắt đầu lệch
+
+| User đưa ra | Phản xạ | Cách quay lại evidence |
+| --- | --- | --- |
+| Lời khen ("ý hay đấy", "có cái đó thì tốt") | **Deflect** | "Cảm ơn bạn! Quay lại bài hôm đó, lúc ấy bạn đã làm gì?" |
+| Câu chung chung / lời hứa tương lai ("thường thì…", "chắc mình sẽ…") | **Anchor** | "Lần gần nhất chuyện đó xảy ra là khi nào?" |
+| Ý tưởng hoặc feature request ("giá mà có cái chấm thử…") | **Dig** | "Nếu có thì nó giúp bạn làm được gì? Hiện tại bạn đang xử lý chuyện đó ra sao?" |
+
+### Từ không được nói trong phỏng vấn
+
+AI, AI Tutor, chấm tự động, chấm sơ bộ, tính năng, app, "bạn có muốn…", "nếu có… bạn có dùng không", "bạn thấy ý tưởng này thế nào".
+
+### Tự rà soát (Checkpoint 2)
+
+- [x] Không câu nào làm lộ solution (không nhắc AI, chấm thử, tính năng).
+- [x] Không câu nào hỏi ý kiến hay dự đoán tương lai; mọi câu neo vào một bài/lần cụ thể.
+- [x] Story opener neo vào "lần gần nhất".
+- [x] Ba câu hỏi chính nối trực tiếp với Big 3.
+- [x] Có câu hỏi có thể làm giả thuyết yếu đi (Big 3 số 3, và "lần nhận góp ý mà không làm theo").
+- [ ] Interviewee đã qua recruitment check — kiểm tra lúc bắt đầu phỏng vấn.
+- [x] Mỗi thành viên đã biết mình phỏng vấn ai — xem bảng phân công.
+
+### Phân công phỏng vấn
+
+Mỗi người phỏng vấn **một người ngoài nhóm** (hai bên đổi vai, mỗi lượt 15 phút). Nhóm ưu tiên ba hồ sơ khác nhau để có cơ hội gặp evidence trái giả thuyết. Hồ sơ là ưu tiên, không bắt buộc — miễn đúng tiêu chí tuyển.
+
+| Interviewer | Hồ sơ ưu tiên tìm | Nhánh giả thuyết lắng nghe kỹ | Người tham gia (mã) |
+| --- | --- | --- | --- |
+| Đỗ Hồng Vỹ | Người hay làm xong bài sát hạn | B (thời gian) · C (động lực) | P1 |
+| Tạ Tiến Dũng | Người đã dùng công cụ (AI bên ngoài, test, checklist riêng) để soát bài | D (đã tự giải quyết) | P2 |
+| Nguyễn Thị Khánh Linh | Người từng bị trừ điểm / phải bổ sung, hoặc hay hỏi bạn/TA | A (không biết bài ở mức nào) · E (không tin phản hồi) | P3 |
+
+Ai cũng hỏi đủ Big 3; "nhánh lắng nghe kỹ" chỉ là chỗ mình đào sâu thêm khi câu chuyện chạm tới.
 
 ### Thay đổi so với guide trước phỏng vấn
 
@@ -206,7 +269,7 @@ Tình huống bắt đầu: học viên vừa làm xong một bài lab/checkpoin
 | --- | --- | --- | --- |
 | Chọn case | Claude so sánh 6 case theo ràng buộc của lab, gợi ý Case 1 | ……… | ……… |
 | Chặng 1 | Claude review nháp cá nhân của Vỹ (chỉ ra job đang viết lại solution, pain viết như fact, thiếu Actor/Capability/Parking Lot), viết lại nháp đó theo mẫu, so sánh 3 nháp của nhóm và đề xuất các điểm chốt; nhóm duyệt và dùng làm bản hội tụ | ……… | ……… |
-| Chặng 2 | ……… | ……… | ……… |
+| Chặng 2 | Claude soạn Big 3, Conversation Guide phiên bản 1, bảng phân công và phần chuẩn bị riêng cho từng người dựa trên Problem Hypothesis đã chốt; nhóm rà lại câu hỏi dẫn dắt | ……… | ……… |
 | Chặng 4 | ……… | ……… | ……… |
 
 > AI không được dùng để tạo interview data, bịa quote hay viết reflection thay cho việc tự nghe lại cuộc phỏng vấn.
@@ -215,5 +278,7 @@ Tình huống bắt đầu: học viên vừa làm xong một bài lab/checkpoin
 
 - `README.md` — file này
 - `drafts/HoVaTen-MSSV.md` — nháp cá nhân Chặng 1 của từng thành viên (trước khi nhóm hội tụ)
-- `interview/notes.md` — Interview Record của lượt mình làm interviewer
-- `interview/recording.m4a` (hoặc `.mp3` / `.mp4`) **hoặc** `interview/recording-link.md` nếu bản ghi lưu trên Drive
+- `interview/HoVaTen-MSSV/` — thư mục riêng của từng người phỏng vấn:
+  - `prep.md` — phần chuẩn bị riêng (hồ sơ cần tìm, nhánh giả thuyết lắng nghe, câu đào sâu, checklist trước/sau)
+  - `notes.md` — Interview Record của lượt mình làm interviewer
+  - `recording.m4a` (hoặc `.mp3` / `.mp4`) **hoặc** `recording-link.md` nếu bản ghi lưu trên Drive
